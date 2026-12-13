@@ -1,0 +1,10 @@
+{
+  "imsvt/etc/init/imsvtdaemon.rc": {
+    "bytes": 331,
+    "sha256": "9fe5820341f02b26d35eed9cc7dc833d67ad483c4cbc3af628baf74095551ef0"
+  },
+  "imsvt/etc/seccomp_policy/imsvtdaemon.policy": {
+    "bytes": 1959,
+    "sha256": "e96b6c24a249505f23e7b5114c0c37a5e88c7d07d98afeb0c2a5ebe7fd860ed8"
+  }
+}

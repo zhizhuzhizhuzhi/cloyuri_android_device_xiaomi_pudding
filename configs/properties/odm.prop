@@ -1,0 +1,26 @@
+# Bluetooth
+bluetooth.device.default_name=Xiaomi 17
+
+# Display
+persist.sys.miui_resolution=1220,2656,520
+ro.vendor.touchfeature.type=247
+
+# Fingerprint
+persist.vendor.fingerprint.type=udfps
+persist.vendor.fingerprint.sensor_location=600|1900|109
+
+# Marketname
+
+# USB
+vendor.usb.product_string=Xiaomi 17
+
+# Payment fingerprint metadata from this device's OS4 factory image.
+ro.hardware.fp.fod=true
+persist.vendor.sys.fp.fod.location.X_Y=528,1889
+persist.vendor.sys.fp.fod.size.width_height=163,163
+persist.vendor.sys.fp.udfps.location.X_Y=528,1889
+persist.vendor.sys.fp.udfps.size.width_height=163,163
+
+# Restore stock screen-content notifications and backlight scale for under-display ALS.
+vendor.display.enable_cwb_notify_sensor=1
+ro.vendor.sensor.maxbrightness=8191

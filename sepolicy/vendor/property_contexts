@@ -1,0 +1,2 @@
+# Backlight scale read by the stock under-display ALS compensation service.
+ro.vendor.sensor.maxbrightness u:object_r:vendor_sensors_prop:s0 exact int
