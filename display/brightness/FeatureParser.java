@@ -1,0 +1,1 @@
+package miui.util; public final class FeatureParser { public static boolean getBoolean(String key,boolean fallback){if("support_night_driving_mode".equals(key))return true;throw new IllegalArgumentException("Unmapped factory feature: "+key);}}

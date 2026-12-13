@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: Apache-2.0
+
+android_app_import {
+    name: "MiuiCameraPudding",
+    overrides: ["Aperture", "ApertureFrameworksBaseOverlay"],
+    apk: "MiuiCamera.apk",
+    certificate: "platform",
+    privileged: true,
+    dex_preopt: { enabled: false },
+}
+cc_prebuilt_library_shared {
+    name: "libcamera_algoup_jni.pudding",
+    stem: "libcamera_algoup_jni.xiaomi",
+    srcs: ["libcamera_algoup_jni.xiaomi.so"],
+    compile_multilib: "64",
+    strip: { none: true },
+    shared_libs: ["libbinder", "libcamera_client", "libcamera_metadata", "libcutils", "libgui", "liblog", "libutils", "libvndksupport", "libandroid", "libandroid_runtime", "libbase", "libmedia_jni_utils", "libnativehelper", "libnativewindow", "libui", "android.hidl.token@1.0-utils", "libc++", "libc", "libm", "libdl"],
+}
+cc_prebuilt_library_shared {
+    name: "libcamera_mianode_jni.pudding",
+    stem: "libcamera_mianode_jni.xiaomi",
+    srcs: ["libcamera_mianode_jni.xiaomi.so"],
+    compile_multilib: "64",
+    strip: { none: true },
+    shared_libs: ["libbinder", "libcamera_client", "libcamera_metadata", "libcutils", "libgui", "liblog", "libutils", "libvndksupport", "libxml2", "libandroid", "libmedia_jni_utils", "libui", "libc++", "libc", "libm", "libdl"],
+}

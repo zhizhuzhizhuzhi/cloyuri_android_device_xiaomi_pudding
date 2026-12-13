@@ -1,0 +1,15 @@
+filegroup {
+    name: "pudding_QPerformance",
+    srcs: ["QPerformance.jar"],
+    visibility: ["//vendor:__subpackages__"],
+}
+filegroup {
+    name: "pudding_UxPerformance",
+    srcs: ["UxPerformance.jar"],
+    visibility: ["//vendor:__subpackages__"],
+}
+filegroup {
+    name: "pudding_WfdCommon",
+    srcs: ["WfdCommon.jar"],
+    visibility: ["//vendor:__subpackages__"],
+}

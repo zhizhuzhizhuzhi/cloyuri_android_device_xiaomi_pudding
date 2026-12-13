@@ -1,0 +1,62 @@
+cc_prebuilt_library_shared {
+    name: "pudding_stock_fov_impl",
+    shared_libs: [
+        "pudding_stock_fov_mqsas",
+        "pudding_stock_fov_misight",
+        "libcutils",
+        "libutils",
+        "liblog",
+        "libsensor",
+        "libsensorservice",
+        "libsensorprivacy",
+        "libbatterystats_aidl",
+        "libbinder",
+        "libfmq",
+        "android.hardware.sensors@1.0",
+        "android.hardware.sensors@2.0",
+        "android.hardware.sensors@2.1",
+        "libpermission",
+        "libhidlbase",
+    ],
+    stem: "libmisensorserviceimpl",
+    srcs: ["libmisensorserviceimpl.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    strip: { none: true },
+    // The original extension resolves its private SensorService ABI at runtime.
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "pudding_stock_fov_mqsas",
+    shared_libs: [
+        "liblog",
+        "libcutils",
+        "libutils",
+        "libbinder",
+    ],
+    stem: "libmqsas",
+    srcs: ["libmqsas.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    strip: { none: true },
+    // The original extension resolves its private SensorService ABI at runtime.
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "pudding_stock_fov_misight",
+    shared_libs: [
+        "liblog",
+        "libcutils",
+        "libutils",
+        "libjsoncpp",
+    ],
+    stem: "libmisight",
+    srcs: ["libmisight.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    strip: { none: true },
+    // The original extension resolves its private SensorService ABI at runtime.
+    check_elf_files: false,
+}
