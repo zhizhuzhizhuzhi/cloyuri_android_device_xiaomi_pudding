@@ -22,7 +22,8 @@ modemfirmware.img;AB
 multiimgqti.img;AB
 pdp_cdb.img;AB
 pdp.img;AB
-pvmfw.img;AB
+# Built and signed with the platform. Retain the OEM image only as a reference.
+pvmfw.img;EXTRACT_ONLY
 qtvm_dtbo.img;AB
 qupfw.img;AB
 secretkeeper.img;AB

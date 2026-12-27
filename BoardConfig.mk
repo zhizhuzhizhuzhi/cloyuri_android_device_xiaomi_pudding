@@ -11,11 +11,14 @@ KERNEL_PATH := $(PUDDING_KERNEL_PATH)
 # Inherit from sm8850-common
 include device/xiaomi/sm8850-common/BoardConfigCommon.mk
 BOARD_VENDOR_SEPOLICY_DIRS += device/xiaomi/pudding/sepolicy/vendor
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += device/xiaomi/pudding/sepolicy/private
 
 # Display
 TARGET_SCREEN_DENSITY := 520
 
-# Dtb/o
+# Both DTBO slots are 32 MiB. The 22 MiB input already has a footer at
+# its own image boundary. Place the rebuilt AVB footer at the slot boundary.
+BOARD_DTBOIMG_PARTITION_SIZE := 33554432
 BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PATH)/dtbo.img
 BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PATH)/dtb
 
@@ -34,6 +37,12 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop
 
 # Inherit from the proprietary version
 include vendor/xiaomi/pudding/BoardConfigVendor.mk
+
+# ABL requests this partition on every normal boot. Authenticate the
+# existing OEM data without adding a firmware write to Android updates.
+PUDDING_COUNTRYCODE_IMAGE := vendor/xiaomi/pudding/radio/countrycode.img
+BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --include_descriptors_from_image $(PUDDING_COUNTRYCODE_IMAGE)
+
 TARGET_BOARD_KERNEL_HEADERS += $(KERNEL_PATH)/kernel-headers
 
 # Dedicated recovery partition; no legacy recovery-from-boot patch.
@@ -47,4 +56,3 @@ TARGET_KERNEL_DLKM_DISABLE := true
 
 # Preserve the daily-build device policies without changing the common system templates.
 $(call soong_config_set_bool,qtiwifi,disable_csi,true)
-$(call soong_config_set_bool,cloyuri_gallery,disable_c2pa,true)

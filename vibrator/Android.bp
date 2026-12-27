@@ -1,3 +1,13 @@
+//
+// Copyright (C) 2023 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+    imports: ["vendor/xiaomi/sm8850-common"],
+}
+
 cc_prebuilt_binary {
     name: "PuddingStockVibrator",
     vintf_fragments: ["vibrator.xml"],

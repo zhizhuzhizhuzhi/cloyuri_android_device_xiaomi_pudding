@@ -1,2 +1,5 @@
 # Display
 vendor.display.enable_spr=1
+
+# ConfigFS UVC and DeviceAsWebcam are both available on this target.
+ro.usb.uvc.enabled=true

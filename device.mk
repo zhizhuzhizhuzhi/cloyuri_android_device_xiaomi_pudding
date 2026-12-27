@@ -4,11 +4,39 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# This panel needs its own backlight nodes. BoostFramework submits the launch
+# hint with the process ID on this board, so Power HAL must not send it twice.
+$(call soong_config_set,xiaomi_ueventd,board_config,//device/xiaomi/pudding/compat:pudding_ueventd_config)
+$(call soong_config_set_bool,xiaomi_power,framework_launch_hint,true)
+
 # Inherit from sm8850-common
 $(call inherit-product, device/xiaomi/sm8850-common/common.mk)
+PRODUCT_CHARACTERISTICS := nosdcard
+
+PRODUCT_COPY_FILES += \
+    device/xiaomi/pudding/compat/usb_compositions.conf:$(TARGET_COPY_OUT_ODM)/etc/usb_compositions.conf \
+    device/xiaomi/pudding/compat/usb-peripherals.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pudding.usb-peripherals.rc
+
+PRODUCT_SOONG_NAMESPACES += device/xiaomi/pudding/compat
+PRODUCT_PACKAGES += \
+    init.xiaomi.legacy-qos.rc \
+    vendor_etc_hal_uuid_map_pudding_xml
+
+# Keep the OS4 audio graph, clients, devices and processing modules together.
+# Only this product exports the matching prebuilt namespace.
+PRODUCT_SOONG_NAMESPACES += device/xiaomi/pudding/audio
+
+# Runtime dependencies of the frozen audio clients. The other v3 audio
+# interfaces are already selected by sm8850-common.
+PRODUCT_PACKAGES += \
+    android.hardware.audio.effect-V3-ndk.vendor \
+    android.hardware.bluetooth.audio-V5-ndk.vendor
 
 # Get non-open-source specific aspects
 $(call inherit-product, vendor/xiaomi/pudding/pudding-vendor.mk)
+
+# Preserve this board's existing persistent-data client authorization.
+PRODUCT_SYSTEM_PROPERTIES += ro.cloyuri.hardware.pdb_client=true
 
 # Complete stock screen-light captures when display content is static.
 PRODUCT_PACKAGES += libpudding_cwb_refresh
@@ -18,11 +46,7 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator-V1-ndk.vendor \
     vendor.qti.hardware.camera.offlinecamera-V2-ndk.vendor
 
-# Euicc
-PRODUCT_PACKAGES += \
-    XiaomiEuicc \
-    XiaomiEsimSwitcher
-
+# The edition selects the LPA. Keep this device's embedded-slot overlay.
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResPudding \
@@ -33,9 +57,13 @@ PRODUCT_PACKAGES += \
     SystemUIResPudding \
     WifiOverlayPudding
 
-# Soong namespaces
+# Keep vendor dependencies private to their consumers. The platform
+# resolves system-server JARs by bare name for R8 tracing and dexpreopt.
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH)/imsvt \
+    $(LOCAL_PATH)/performance \
+    $(LOCAL_PATH)/thales \
+    $(LOCAL_PATH)/vibrator
 
 # Compatibility for absolute ODM paths used by the stock camera stack.
 $(call inherit-product, device/xiaomi/pudding/camera-odm-compat/packages.mk)
@@ -55,7 +83,6 @@ PRODUCT_COPY_FILES += \
 
 # Peripheral services and device configuration
 PRODUCT_PACKAGES += \
-    PuddingNetworkStackOverlay \
     MiuiCameraPudding \
     libcamera_algoup_jni.pudding \
     libcamera_mianode_jni.pudding \
@@ -78,12 +105,11 @@ PRODUCT_VENDOR_PROPERTIES += \
 # ST HAL requires its separate firmware and RF path configuration.
 PRODUCT_COPY_FILES += device/xiaomi/pudding/nfc/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-hal-st.conf
 # Java boost wrappers also require their JNI implementation and broker.
-PRODUCT_PACKAGES += libqti_performance libbeluga perfservice libskewknob_system
+PRODUCT_PACKAGES += libqti_performance libbeluga perfservice
 PRODUCT_COPY_FILES += \
     vendor/qcom/sm8850/system/perf/proprietary/system/etc/permissions/com.qualcomm.qti.Performance.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.qualcomm.qti.Performance.xml \
-    vendor/qcom/sm8850/system/perf/proprietary/system/etc/permissions/com.qualcomm.qti.UxPerformance.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.qualcomm.qti.UxPerformance.xml \
-    vendor/qcom/sm8850/system/perf/proprietary/system_ext/etc/init/perfservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/perfservice.rc \
-    vendor/qcom/sm8850/system/perf/proprietary/system_ext/etc/seccomp_policy/perfservice.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/perfservice.policy
+    vendor/qcom/sm8850/system/perf/proprietary/system/etc/permissions/com.qualcomm.qti.UxPerformance.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.qualcomm.qti.UxPerformance.xml
+
 $(call inherit-product, device/xiaomi/pudding/vibrator/vibrator.mk)
 
 $(call inherit-product, device/xiaomi/pudding/thales/thales.mk)
@@ -92,10 +118,17 @@ $(call inherit-product, device/xiaomi/pudding/thales/thales.mk)
 PRODUCT_BOOT_JARS += QPerformance UxPerformance
 
 # Original HyperOS dual ALS policy, loaded only on pudding.
-PRODUCT_PACKAGES += PuddingStockBrightness PuddingBrightnessFrameworkResources
+PRODUCT_PACKAGES += PuddingStockBrightness PuddingBrightnessFrameworkResources \
+    PuddingBrightnessDeviceResources
+PRODUCT_PACKAGES += pudding-hardware-adapters
+PRODUCT_SYSTEM_SERVER_JARS += pudding-hardware-adapters
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.cloyuri.hardware.class=com.xiaomi.pudding.brightness.stock.PuddingHardware \
+    ro.cloyuri.compat.light_fusion=true \
+    ro.cloyuri.compat.linear_brightness=true
 
-# Complete the stock workload classification path (model JNI dependencies install transitively).
-PRODUCT_PACKAGES += workloadclassifier libqti_workloadclassifiermodel
+# The classifier requires the model and the private JNI stack in performance/.
+PRODUCT_PACKAGES += workloadclassifier
 PRODUCT_COPY_FILES += vendor/qcom/sm8850/system/perf/proprietary/system_ext/etc/perf/wlc_model.tflite:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/wlc_model.tflite
 
 PRODUCT_COPY_FILES += vendor/qcom/sm8850/system/perf/proprietary/system_ext/etc/perf/scaler_params.pb:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/scaler_params.pb
@@ -108,11 +141,9 @@ PRODUCT_ODM_PROPERTIES += \
 # Stock pudding disables the legacy fb0 whitepoint calibration interface.
 PRODUCT_ODM_PROPERTIES += ro.vendor.whitepoint_calibration_enable=false
 
-# Bootclasspath jars and JNI must be visible to the platform namespace.
+# Export this SoC's performance modules to Make.
 PRODUCT_SOONG_NAMESPACES += vendor/qcom/sm8850/system/perf
 
-# Keep the exact tested WLC inference libraries private to avoid platform TF Lite ABI collisions.
-PRODUCT_PACKAGES += libpudding_wlc_tflite libpudding_wlc_textclassifier_hash
 PRODUCT_COPY_FILES += device/xiaomi/pudding/camera/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.coeff:$(TARGET_COPY_OUT_ODM)/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.coeff
 PRODUCT_COPY_FILES += device/xiaomi/pudding/camera/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.mem:$(TARGET_COPY_OUT_ODM)/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.mem
 PRODUCT_COPY_FILES += device/xiaomi/pudding/camera/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.pher:$(TARGET_COPY_OUT_ODM)/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.pher
@@ -165,9 +196,13 @@ TARGET_CAMERA_PACKAGE_NAME := com.android.camera
 # Match stock SM8850 emsync mode enumeration; destination scaler blocks it.
 PRODUCT_ODM_PROPERTIES += vendor.display.disable_dest_scaler=1
 
-# Preserve full-size JPEG/YUV streams from the stock camera client.
-PRODUCT_VENDOR_PROPERTIES += \
-    persist.vendor.camera.privapp.list=com.android.camera
+# The CameraManager in Cloyuri filters onboard IDs 2+ by exact package.
+# The stock camera must see the SAT and physical IDs when it selects a session.
+PRODUCT_VENDOR_PROPERTIES += vendor.camera.aux.packagelist=com.android.camera
+
+# cameraserver uses this separate list for full-size JPEG/YUV streams.
+# QTI declares a system-restricted property. Load it through init.
+PRODUCT_SYSTEM_EXT_PROPERTIES += persist.vendor.camera.privapp.list=com.android.camera
 
 # Permit native ARR low-rate idle selection on the LTPO panel.
 PRODUCT_SYSTEM_PROPERTIES += debug.sf.vrr_idle_min_fps=1

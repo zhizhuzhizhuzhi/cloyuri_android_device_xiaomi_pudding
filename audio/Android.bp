@@ -1,0 +1,1672 @@
+// SPDX-License-Identifier: Apache-2.0
+
+// Select this set together. The OS4 DSP, AGM graph and PAL device plug-ins
+// share a private ABI. The public AIDL interfaces stay in their own projects.
+soong_namespace {
+    imports: [
+        "hardware/qcom-caf/sm8850",
+        "vendor/xiaomi/sm8850-common",
+        "hardware/qcom-caf/wlan",
+        "hardware/xiaomi",
+    ],
+}
+
+cc_defaults {
+    name: "pudding_os4_audio_defaults",
+    owner: "xiaomi",
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+}
+
+// The OS4 AIDL clients are already linked. Their DT_NEEDED lists contain
+// several frozen generations of the audio types. Validate these nine ELFs
+// against the actual vendor libraries without linking the generated AIDL
+// sources into the same C++ target. Each rule emits its input unchanged
+// only after the normal Android ELF checker has accepted it.
+os4_audio_check = "set -e; set -- $(in); elf=$$1; shift; " +
+    "args=(); for dep in \"$$@\"; do args+=(--shared-lib \"$$dep\"); done; " +
+    "$(location check_elf_file) --llvm-readobj $(location llvm-readobj) " +
+    "--soname $$(basename $(out)) \"$${args[@]}\" \"$$elf\" && cp \"$$elf\" $(out)"
+
+prebuilt_etc {
+    name: "pudding_audio_rpc_init",
+    vendor: true,
+    src: "//vendor/xiaomi/sm8850-common:sm8850_audio_vendor.qti.audio-adsprpc-service.rc",
+    sub_dir: "init",
+    filename: "pudding-audio-rpc.rc",
+}
+
+cc_prebuilt_binary {
+    name: "audioadsprpcd",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_audioadsprpcd"],
+    required: ["pudding_audio_rpc_init"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+    ],
+}
+
+cc_prebuilt_binary {
+    name: "audiohalservice.qti",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_audiohalservice.qti"],
+    relative_install_path: "hw",
+    init_rc: ["pudding-audio-hal.rc"],
+    vintf_fragments: [
+        "pudding-audio-core.xml",
+        "pudding-audio-effect.xml",
+    ],
+    shared_libs: [
+        "libbase",
+        "libbinder",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "liblog",
+        "libtinyxml2-v36",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "customva_plugin",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_customva_plugin"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+        "liblx-osal",
+        "libvui_utils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "hotword_plugin",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_hotword_plugin"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+        "liblx-osal",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libaudiocorehal.default",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libaudiocorehal.default",
+        ":android.hardware.audio.core-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libaudioaidlcommon",
+        ":libaudioserviceexampleimpl",
+        ":libaudioutils",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":libhardware",
+        ":liblog",
+        ":libm",
+        ":libmedia_helper",
+        ":libstagefright_foundation",
+        ":libutils",
+        ":libxml2",
+    ],
+    out: ["libaudiocorehal.default.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudiocorehal.default",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libaudiocorehal.default"],
+    check_elf_files: false, // Checked by the input rule above.
+    relative_install_path: "hw",
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "libaudioaidlcommon",
+        "libaudioserviceexampleimpl",
+        "libaudioutils",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "libhardware",
+        "liblog",
+        "libmedia_helper",
+        "libstagefright_foundation",
+        "libutils",
+        "libxml2",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libaudiocorehal.qti",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libaudiocorehal.qti",
+        ":android.hardware.audio.core-V3-ndk",
+        ":android.hardware.audio.core.sounddose-V1-ndk",
+        ":android.hardware.audio.effect-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libagm",
+        ":libar-gpr",
+        ":libar-pal",
+        ":libaudiocloudctrl",
+        ":libaudioplatformconverter.qti",
+        ":libaudioutils",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":libhardware",
+        ":libhardware_legacy",
+        ":liblog",
+        ":libm",
+        ":libmedia_helper",
+        ":libmediautils_vendor",
+        ":libmemunreachable",
+        ":libmisfpsop",
+        ":libmisight",
+        ":libmisops",
+        ":libstagefright_foundation",
+        ":libtinyxml2",
+        ":libultrasound_notify",
+        ":libutils",
+        ":libxlog",
+        ":libxml2",
+        ":qti-audio-types-aidl-V1-ndk",
+    ],
+    out: ["libaudiocorehal.qti.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudiocorehal.qti",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libaudiocorehal.qti"],
+    check_elf_files: false, // Checked by the input rule above.
+    relative_install_path: "hw",
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "libagm",
+        "libar-gpr",
+        "libar-pal",
+        "libaudiocloudctrl",
+        "libaudioplatformconverter.qti",
+        "libaudioutils",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "libhardware",
+        "libhardware_legacy",
+        "liblog",
+        "libmedia_helper",
+        "libmediautils_vendor",
+        "libmemunreachable",
+        "libmisfpsop",
+        "libmisight",
+        "libmisops",
+        "libstagefright_foundation",
+        "libtinyxml2",
+        "libultrasound_notify",
+        "libutils",
+        "libxlog",
+        "libxml2",
+        "qti-audio-types-aidl-V1-ndk",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libaudioeffecthal.qti",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libaudioeffecthal.qti",
+        ":android.hardware.audio.effect-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.hardware.common.fmq-V1-ndk",
+        ":libaudioaidlcommon",
+        ":libaudioutils",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":liblog",
+        ":libm",
+        ":libtinyxml2-v36",
+        ":libutils",
+    ],
+    out: ["libaudioeffecthal.qti.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioeffecthal.qti",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libaudioeffecthal.qti"],
+    check_elf_files: false, // Checked by the input rule above.
+    relative_install_path: "hw",
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "android.hardware.common.fmq-V1-ndk",
+        "libaudioaidlcommon",
+        "libaudioutils",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "liblog",
+        "libtinyxml2-v36",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libPeripheralStateUtils",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libPeripheralStateUtils"],
+    shared_libs: [
+        "libbase",
+        "libc++",
+        "libcutils",
+        "liblog",
+        "libminkdescriptor",
+        "libminksocket_vendor",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libagm",
+    header_libs: ["libagm_headers"],
+    export_header_lib_headers: ["libagm_headers"],
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libagm"],
+    shared_libs: [
+        "libar-gsl",
+        "libarmemlog",
+        "libats",
+        "libaudio_log_utils",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libmisight",
+        "libtinyalsa",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libagmclient",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libagmclient"],
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "liblog",
+        "libutils",
+        "vendor.qti.hardware.agm-V1-ndk",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libagmipcservice",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libagmipcservice"],
+    vintf_fragments: ["pudding-agm.xml"],
+    shared_libs: [
+        "libagm",
+        "libar-gsl",
+        "libbase",
+        "libbinder",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "liblog",
+        "libutils",
+        "vendor.qti.hardware.agm-V1-ndk",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libar-acdb",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libar-acdb"],
+    shared_libs: [
+        "libc++",
+        "liblx-osal",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libar-gpr",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libar-gpr"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+        "liblx-osal",
+        "libxlog",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libar-gsl",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libar-gsl"],
+    shared_libs: [
+        "libar-acdb",
+        "libar-gpr",
+        "libc++",
+        "libcutils",
+        "liblx-ar_util",
+        "liblx-osal",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libar-pal",
+    header_libs: ["libarpal_headers"],
+    export_header_lib_headers: ["libarpal_headers"],
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libar-pal"],
+    shared_libs: [
+        "libPeripheralStateUtils",
+        "libagmclient",
+        "libar-gsl",
+        "libarmemlog",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "libhidlbase",
+        "liblog",
+        "liblx-osal",
+        "libmisight",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+        "libxml2",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libats",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libats"],
+    shared_libs: [
+        "libar-acdb",
+        "libar-gsl",
+        "libc++",
+        "libcutils",
+        "libdiag",
+        "liblx-osal",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudiochargerlistener",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libaudiochargerlistener"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libaudioplatformconverter.qti",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libaudioplatformconverter.qti",
+        ":android.hardware.audio.core-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libar-pal",
+        ":libbase",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libm",
+        ":libstagefright_foundation",
+    ],
+    out: ["libaudioplatformconverter.qti.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioplatformconverter.qti",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libaudioplatformconverter.qti"],
+    check_elf_files: false, // Checked by the input rule above.
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "libar-pal",
+        "libbase",
+        "libc++",
+        "libcutils",
+        "libstagefright_foundation",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libaudioserviceexampleimpl",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libaudioserviceexampleimpl",
+        ":android.hardware.audio.core-V3-ndk",
+        ":android.hardware.audio.core.sounddose-V3-ndk",
+        ":android.hardware.bluetooth.audio-V5-ndk",
+        ":android.hardware.bluetooth.audio-impl",
+        ":android.hardware.common-V2-ndk",
+        ":android.hardware.common.fmq-V1-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libalsautilsv2",
+        ":libaudio_aidl_conversion_common_ndk",
+        ":libaudioaidlcommon",
+        ":libaudioutils",
+        ":libaudioutils_shim",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libbluetooth_audio_session_aidl",
+        ":libbluetooth_audio_session_aidl_shim",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":liblog",
+        ":libm",
+        ":libmedia_helper",
+        ":libmediautils_vendor",
+        ":libnbaio_mono",
+        ":libstagefright_foundation",
+        ":libtinyalsav2",
+        ":libutils",
+        ":libxml2",
+        ":qti-audio-types-aidl-V1-ndk",
+    ],
+    out: ["libaudioserviceexampleimpl.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioserviceexampleimpl",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libaudioserviceexampleimpl"],
+    check_elf_files: false, // Checked by the input rule above.
+    shared_libs: [
+        "android.hardware.bluetooth.audio-impl",
+        "android.hardware.common-V2-ndk",
+        "android.hardware.common.fmq-V1-ndk",
+        "libalsautilsv2",
+        "libaudio_aidl_conversion_common_ndk",
+        "libaudioaidlcommon",
+        "libaudioutils",
+        "libaudioutils_shim",
+        "libbase",
+        "libbinder_ndk",
+        "libbluetooth_audio_session_aidl",
+        "libbluetooth_audio_session_aidl_shim",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "liblog",
+        "libmedia_helper",
+        "libmediautils_vendor",
+        "libnbaio_mono",
+        "libstagefright_foundation",
+        "libtinyalsav2",
+        "libutils",
+        "libxml2",
+        "qti-audio-types-aidl-V1-ndk",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libbatterylistener",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libbatterylistener"],
+    shared_libs: [
+        "android.hardware.health-V1-ndk",
+        "android.hardware.health@1.0",
+        "android.hardware.health@2.0",
+        "android.hardware.health@2.1",
+        "android.hardware.power@1.2",
+        "libaudioutils",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_bt",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_bt"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libpal_sounddose",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_display",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_display"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_dummy",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_dummy"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_ec_ref",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_ec_ref"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_ext_ec",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_ext_ec"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_fm",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_fm"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_handset",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_handset"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libdev_speaker",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_handset_mic",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_handset_mic"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_handset_va",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_handset_va"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_haptics",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_haptics"],
+    shared_libs: [
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_headphone",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_headphone"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libpal_sounddose",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_headset_mic",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_headset_mic"],
+    shared_libs: [
+        "libagmclient",
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "libhidlbase",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_headset_va",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_headset_va"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_proxy",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_proxy"],
+    shared_libs: [
+        "libar-pal",
+        "libarmemlog",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_speaker",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_speaker"],
+    shared_libs: [
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_speaker_mic",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_speaker_mic"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_ultrasound",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_ultrasound"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libdev_usb",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libdev_usb"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libpal_sounddose",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libfmpal",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libfmpal"],
+    shared_libs: [
+        "libar-pal",
+        "libaudioroute",
+        "libaudioutils",
+        "libbase",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libhfp_pal",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libhfp_pal"],
+    shared_libs: [
+        "libar-pal",
+        "libaudioroute",
+        "libaudioutils",
+        "libbase",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "libxlog",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "liblx-ar_util",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_liblx-ar_util"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+        "liblx-osal",
+        "libmisight",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "liblx-osal",
+    header_libs: ["libarosal_headers"],
+    export_header_lib_headers: ["libarosal_headers"],
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_liblx-osal"],
+    shared_libs: [
+        "libc++",
+        "libcdsprpc",
+        "libcutils",
+        "libdiag",
+        "libion",
+        "liblog",
+        "libpdmapper",
+        "libpdnotifier",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libpal_sounddose",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libpal_sounddose"],
+    shared_libs: [
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "libsession_agm",
+        "libsession_ar",
+        "libtinyalsa",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libpalclient",
+    header_libs: ["libarpal_headers"],
+    export_header_lib_headers: ["libarpal_headers"],
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libpalclient"],
+    shared_libs: [
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "liblog",
+        "libutils",
+        "vendor.qti.hardware.pal-V1-ndk",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_agm",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_agm"],
+    shared_libs: [
+        "libagmclient",
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_ar",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_ar"],
+    shared_libs: [
+        "libagmclient",
+        "libar-gsl",
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libtinyalsa",
+        "libtinycompress",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_compress",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_compress"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+        "libutilscallstack",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_compress_config",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_compress_config"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libsession_compress",
+        "libtinyalsa",
+        "libtinycompress",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_pcm",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_pcm"],
+    shared_libs: [
+        "libagmclient",
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_pcm_config",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_pcm_config"],
+    shared_libs: [
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libsession_pcm",
+        "libtinyalsa",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_voice",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_voice"],
+    shared_libs: [
+        "libar-pal",
+        "libaudioroute",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libtinyalsa",
+        "libtinycompress",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsession_voice_config",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libsession_voice_config"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libsession_voice",
+        "libtinyalsa",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_acd",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_acd"],
+    shared_libs: [
+        "libar-gsl",
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_asr",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_asr"],
+    shared_libs: [
+        "libar-gsl",
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_calltranslation",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_calltranslation"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libstream_common",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_common",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_common"],
+    shared_libs: [
+        "libar-gsl",
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_commonproxy",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_commonproxy"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libstream_common",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_compress",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_compress"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_contextproxy",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_contextproxy"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libstream_common",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_dummy",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_dummy"],
+    shared_libs: [
+        "libar-gsl",
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_haptics",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_haptics"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libstream_pcm",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_incall",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_incall"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_nontunnel",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_nontunnel"],
+    shared_libs: [
+        "libar-gsl",
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_pcm",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_pcm"],
+    shared_libs: [
+        "libar-gpr",
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_sensorpcmdata",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_sensorpcmdata"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libstream_common",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_sensorrenderer",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_sensorrenderer"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libstream_common",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_soundtrigger",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_soundtrigger"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libstream_ultrasound",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libstream_ultrasound"],
+    shared_libs: [
+        "libar-pal",
+        "libc++",
+        "libcutils",
+        "libexpat",
+        "liblog",
+        "liblx-osal",
+        "libsession_ar",
+        "libsession_pcm",
+        "libstream_common",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libvui_utils",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_libvui_utils"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+        "liblx-osal",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libqcompostprocbundle",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libqcompostprocbundle",
+        ":android.hardware.audio.effect-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.hardware.common.fmq-V1-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libar-pal",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":libm",
+        ":libutils",
+    ],
+    out: ["libqcompostprocbundle.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqcompostprocbundle",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libqcompostprocbundle"],
+    check_elf_files: false, // Checked by the input rule above.
+    relative_install_path: "soundfx",
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "android.hardware.common.fmq-V1-ndk",
+        "libar-pal",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "libutils",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libqcomvisualizer",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libqcomvisualizer",
+        ":android.hardware.audio.effect-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.hardware.common.fmq-V1-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libar-pal",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":libm",
+        ":libutils",
+    ],
+    out: ["libqcomvisualizer.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqcomvisualizer",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libqcomvisualizer"],
+    check_elf_files: false, // Checked by the input rule above.
+    relative_install_path: "soundfx",
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "android.hardware.common.fmq-V1-ndk",
+        "libar-pal",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "libutils",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libqcomvoiceprocessing",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libqcomvoiceprocessing",
+        ":android.hardware.audio.effect-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.hardware.common.fmq-V1-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":libm",
+        ":libutils",
+    ],
+    out: ["libqcomvoiceprocessing.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqcomvoiceprocessing",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libqcomvoiceprocessing"],
+    check_elf_files: false, // Checked by the input rule above.
+    relative_install_path: "soundfx",
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "android.hardware.common.fmq-V1-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "libutils",
+    ],
+}
+
+cc_genrule {
+    name: "pudding_check_libvolumelistener",
+    vendor: true,
+    compile_multilib: "64",
+    tools: ["check_elf_file", "llvm-readobj"],
+    srcs: [
+        "//vendor/xiaomi/sm8850-common:sm8850_audio_libvolumelistener",
+        ":android.hardware.audio.effect-V3-ndk",
+        ":android.hardware.common-V2-ndk",
+        ":android.hardware.common.fmq-V1-ndk",
+        ":android.media.audio.common.types-V4-ndk",
+        ":libar-pal",
+        ":libbase",
+        ":libbinder_ndk",
+        ":libc++",
+        ":libc",
+        ":libcutils",
+        ":libdl",
+        ":libfmq",
+        ":libm",
+        ":libutils",
+    ],
+    out: ["libvolumelistener.so"],
+    cmd: os4_audio_check,
+}
+
+cc_prebuilt_library_shared {
+    name: "libvolumelistener",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: [":pudding_check_libvolumelistener"],
+    check_elf_files: false, // Checked by the input rule above.
+    relative_install_path: "soundfx",
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "android.hardware.common.fmq-V1-ndk",
+        "libar-pal",
+        "libbase",
+        "libbinder_ndk",
+        "libc++",
+        "libcutils",
+        "libfmq",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "sva_plugin",
+    defaults: ["pudding_os4_audio_defaults"],
+    prefer: true,
+    srcs: ["//vendor/xiaomi/sm8850-common:sm8850_audio_sva_plugin"],
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+        "liblx-osal",
+        "libvui_utils",
+    ],
+}

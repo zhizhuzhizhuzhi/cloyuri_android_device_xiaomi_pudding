@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: Apache-2.0
+
+soong_namespace {
+    imports: [
+        "device/xiaomi/sm8850-common",
+        "hardware/xiaomi",
+    ],
+}
+
+genrule {
+    name: "pudding_ueventd_config",
+    srcs: [
+        "//device/xiaomi/sm8850-common:sm8850_ueventd_base",
+        "panel.rc",
+        "usb-devices.rc",
+    ],
+    cmd: "cat $(in) > $(out)",
+    out: ["ueventd.pudding.rc"],
+}
+
+install_symlink {
+    name: "vendor_etc_hal_uuid_map_pudding_xml",
+    soc_specific: true,
+    installed_location: "etc/hal_uuid_map_pudding.xml",
+    symlink_target: "/vendor/etc/hal_uuid_map_config.xml",
+}

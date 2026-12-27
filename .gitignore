@@ -1,19 +1,18 @@
+# Only the matched inputs listed in dependencies.lock.json are external.
+__pycache__/
 /bootjars/*.jar
+/camera/MiuiCamera.apk
 /camera/*.so
-/camera/*.apk
 /camera/firmware/
 /display/brightness/*.apk
 /display/brightness/*.jar
 /firmware-fingerprint/
 /imsvt/bin/
+/imsvt/etc/
 /imsvt/lib64/
-/nfc/firmware/
+/nfc/firmware/st54l_fw.bin
+/performance/*.so
 /sensors/fov/*.so
 /thales/runtime/
 /vibrator/firmware/
 /vibrator/runtime/
-__pycache__/
-
-/imsvt/etc/init/imsvtdaemon.rc
-
-/imsvt/etc/seccomp_policy/imsvtdaemon.policy

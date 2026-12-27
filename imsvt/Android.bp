@@ -1,3 +1,13 @@
+//
+// Copyright (C) 2023 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+    imports: ["vendor/xiaomi/sm8850-common"],
+}
+
 // Exact OS4 IMS VT daemon and AIDL ABI. Required by the stock IMS client.
 cc_prebuilt_binary {
     name: "pudding-imsvtdaemon",

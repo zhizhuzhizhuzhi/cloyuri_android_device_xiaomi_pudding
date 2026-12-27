@@ -1,4 +1,144 @@
 {
+  "bootjars/QPerformance.jar": {
+    "bytes": 33225,
+    "sha256": "8b9d1ad6345437c2df585b4e4bf9d925398deb306132ee92e41112074ca9743c"
+  },
+  "bootjars/UxPerformance.jar": {
+    "bytes": 14445,
+    "sha256": "7d9d8c0653ce4e0e419ff99ac8657041fb83d75e65f6fcf600494b73744d426c"
+  },
+  "bootjars/WfdCommon.jar": {
+    "bytes": 107489,
+    "sha256": "cfbeb5ed77ebc7c8c59a3279aa29d22426db6da26a916e61ca90195423ea886f"
+  },
+  "camera/MiuiCamera.apk": {
+    "bytes": 197311454,
+    "sha256": "f1b0aab3d5cbfb456bbf34ad54057c4b934d37bfe05fb9349781e08d78d78f80"
+  },
+  "camera/firmware/PROVENANCE.json": {
+    "bytes": 1493,
+    "sha256": "30c9fd6f1bd0d5f6e7deb1673fecd9afbfc60d01330bd6df376eeb368a6d95c3"
+  },
+  "camera/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.coeff": {
+    "bytes": 364,
+    "sha256": "0a60f05cc74944ac559c1c4a13ad6a241981c4b6fb889282cfbdc1de38699263"
+  },
+  "camera/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.mem": {
+    "bytes": 1024,
+    "sha256": "c1cb3f804e04fd5fdc58b1f9302df34ef8e9374663be472a459b8a8407e654df"
+  },
+  "camera/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.pher": {
+    "bytes": 28,
+    "sha256": "8ff0674adf7ee8da0bf8406908dd57321376284cba170654163e8eabb04d81e7"
+  },
+  "camera/firmware/pudding_ofilm_s5kjn5_bu24619_tele_ii_ois.prog": {
+    "bytes": 2296,
+    "sha256": "20a1f88e90edd58a244da08a015ca8703ab1ce8d0f38254dccc6fde28066e7aa"
+  },
+  "camera/firmware/pudding_sunny_s5kjn5_bu24619_tele_i_ois.coeff": {
+    "bytes": 364,
+    "sha256": "7283e063937a48e74862e19dd9570c14fbaea4370df6da871c778cc9306bcd08"
+  },
+  "camera/firmware/pudding_sunny_s5kjn5_bu24619_tele_i_ois.mem": {
+    "bytes": 1024,
+    "sha256": "c1cb3f804e04fd5fdc58b1f9302df34ef8e9374663be472a459b8a8407e654df"
+  },
+  "camera/firmware/pudding_sunny_s5kjn5_bu24619_tele_i_ois.pher": {
+    "bytes": 28,
+    "sha256": "8ff0674adf7ee8da0bf8406908dd57321376284cba170654163e8eabb04d81e7"
+  },
+  "camera/firmware/pudding_sunny_s5kjn5_bu24619_tele_i_ois.prog": {
+    "bytes": 2296,
+    "sha256": "20a1f88e90edd58a244da08a015ca8703ab1ce8d0f38254dccc6fde28066e7aa"
+  },
+  "camera/libcamera_algoup_jni.xiaomi.so": {
+    "bytes": 85072,
+    "sha256": "2c3a72d0dfe272e0883e4ac4a055a933ba4da38a11405c4c6eef80982afd0cf8"
+  },
+  "camera/libcamera_mianode_jni.xiaomi.so": {
+    "bytes": 101040,
+    "sha256": "2c2839547705325859553646158a7f3ae48558463a0bfb2c8ef3a6a0d34d5c56"
+  },
+  "display/brightness/framework-ext-res.apk": {
+    "bytes": 4868579,
+    "sha256": "b6e9ff083e2c0bfae032b41dc03b4c9009b8e6e2c5d0c952aeeae877b374a596"
+  },
+  "display/brightness/os4-miui-framework-overlay.apk": {
+    "bytes": 16815,
+    "sha256": "910d5702554dabc1315de6897ffa79da1c732afbd58b5a58164a9bcbe53beef3"
+  },
+  "display/brightness/os4-pocket-policy.jar": {
+    "bytes": 5360,
+    "sha256": "5058770de7febe261c31e4ecdbf217285815efe512e9dbb04d3ea95763d6c395"
+  },
+  "display/brightness/os4-refactor-nit.jar": {
+    "bytes": 74884,
+    "sha256": "e56f253697f4ede491aaaf905ec2d6b70281f29af0c0d44a5b5a08d70f57a228"
+  },
+  "display/brightness/os4-stock-policy.jar": {
+    "bytes": 28759,
+    "sha256": "2f68d69a9354b6270bc1cddf7b4a0509fed4207fd86f57b01e42a5a75eab676e"
+  },
+  "display/brightness/os4-torch-policy.jar": {
+    "bytes": 10600,
+    "sha256": "5fc5090a2e24b9c2f02bf446593df3e10903cce74464a30fe1f3469ab1cddff0"
+  },
+  "display/brightness/os4-touch-policy.jar": {
+    "bytes": 22836,
+    "sha256": "f57c35f1cd6b5077ec55c559b7f8aefc86e95a4b9b705ee2e947f0885f89c555"
+  },
+  "display/brightness/os4-wake-policy.jar": {
+    "bytes": 37060,
+    "sha256": "30416829e2c8258d5b83e3a5dd19b37931a803730223455f83b321e825e8f7be"
+  },
+  "firmware-fingerprint/PROVENANCE.json": {
+    "bytes": 1910,
+    "sha256": "7d98b75be5089462da07bee3f1e2da997f1d890703ff3d0896e0cd9a624cca02"
+  },
+  "firmware-fingerprint/gfus_v1.b00": {
+    "bytes": 568,
+    "sha256": "8b3a393d6a915c1ad1096e420b57bc9141d71c9ae3c146d717267800d7041a97"
+  },
+  "firmware-fingerprint/gfus_v1.b01": {
+    "bytes": 4707016,
+    "sha256": "ae8fdbae247abf712159a6f051d3ad3ffc358be39d94f3a92d50ae078fdf7803"
+  },
+  "firmware-fingerprint/gfus_v1.b02": {
+    "bytes": 231,
+    "sha256": "cb5d8c3f90e0b4a076268cbd56521c51708cc249689b745c7df4a6f67f1b789a"
+  },
+  "firmware-fingerprint/gfus_v1.b03": {
+    "bytes": 2208,
+    "sha256": "9a763bc312b99ff22769084aa6d065a249a5fe50fa5e1f1a70b8a2137c70dad8"
+  },
+  "firmware-fingerprint/gfus_v1.b04": {
+    "bytes": 7520908,
+    "sha256": "4cbecd588327af34300c15458bef0287589d538ad6887b55497c442afe5bccd2"
+  },
+  "firmware-fingerprint/gfus_v1.b05": {
+    "bytes": 336,
+    "sha256": "2fc7212d6e0b68171d4579c7c9f2b7b090c81f9aba147c7bc0e4c6b9d53e849f"
+  },
+  "firmware-fingerprint/gfus_v1.b06": {
+    "bytes": 203252,
+    "sha256": "87e373138970b72ba9b0cdf673afb664242470ae9fc8a87945f36fec783309f8"
+  },
+  "firmware-fingerprint/gfus_v1.b07": {
+    "bytes": 2208,
+    "sha256": "9a763bc312b99ff22769084aa6d065a249a5fe50fa5e1f1a70b8a2137c70dad8"
+  },
+  "firmware-fingerprint/gfus_v1.b08": {
+    "bytes": 4552,
+    "sha256": "c84f85c7ed64817ccdd52d467ab6bdf5f8b571d83c9e8361e5cbc51bd4c5c2b9"
+  },
+  "firmware-fingerprint/gfus_v1.mdt": {
+    "bytes": 5120,
+    "sha256": "6163c246a24dddc370a21aa87296807f3166b3332618d7b2dddab31880aeb71f"
+  },
+  "imsvt/bin/imsvtdaemon": {
+    "bytes": 122216,
+    "sha256": "06b69d4cdbff2ad5e552c8631098d79d9205299c0578e065c1673bb4807e4523"
+  },
   "imsvt/etc/init/imsvtdaemon.rc": {
     "bytes": 331,
     "sha256": "9fe5820341f02b26d35eed9cc7dc833d67ad483c4cbc3af628baf74095551ef0"
@@ -6,5 +146,3001 @@
   "imsvt/etc/seccomp_policy/imsvtdaemon.policy": {
     "bytes": 1959,
     "sha256": "e96b6c24a249505f23e7b5114c0c37a5e88c7d07d98afeb0c2a5ebe7fd860ed8"
+  },
+  "imsvt/lib64/vendor.qti.ImsVtService-ndk.so": {
+    "bytes": 102384,
+    "sha256": "ffc28bc8228d70d376beae1b0554b6d146a29af503fa8d8900a8798dd6ab4071"
+  },
+  "nfc/firmware/st54l_fw.bin": {
+    "bytes": 260157,
+    "sha256": "22a9e85dfe459676f401fbc67cf9870176c7d9c583aefd9963701b2e112fbe4d"
+  },
+  "performance/libpudding_wlc_textclassifier_hash.so": {
+    "bytes": 69568,
+    "sha256": "ec8705226b24078bd4fcd6f67adadff7b08c969d0cf9e6324464595ebffbf06d"
+  },
+  "performance/libpudding_wlc_tflite.so": {
+    "bytes": 4681096,
+    "sha256": "3e20718181b5cc88a002db85dc5f12f846098310581f73456bfb132602fb126e"
+  },
+  "sensors/fov/libmisensorserviceimpl.so": {
+    "bytes": 416376,
+    "sha256": "a39a829751b659b731ba32737f0534b9b730ec8e05dbc86ea2ef936df3b1135e"
+  },
+  "sensors/fov/libmisight.so": {
+    "bytes": 36560,
+    "sha256": "49fc34ab34e70ecc9706b68826883e7429465bfe54bb01112b596729f40987b8"
+  },
+  "sensors/fov/libmqsas.so": {
+    "bytes": 52096,
+    "sha256": "d88541322499112323344096c57bddb51fbf386a1ee86d4cd1f307a3dacf254e"
+  },
+  "thales/runtime/android.hardware.security.keymint-service.strongbox-thales": {
+    "bytes": 72281,
+    "sha256": "9bc67b3fa14f04ab55d46084c2d1411cb129c1cccfc378fcca2f1ae3b73ca459"
+  },
+  "thales/runtime/android.hardware.weaver-service.thales": {
+    "bytes": 72329,
+    "sha256": "b8cc9d9bd9b1d9d6017cc609ce1fcddaf64d106f5be2ac146253c55022755723"
+  },
+  "thales/runtime/ese_weaver_thales.so": {
+    "bytes": 136865,
+    "sha256": "2c8936452d466f9cb68f4d7bceab0294410cd0b1a7664a7f17e2e139130f8dd0"
+  },
+  "thales/runtime/libcppbor.so": {
+    "bytes": 137497,
+    "sha256": "22d62483e4b9ce7107c4f04d6a63a6b9fc0dd51829452e9b12cdc1a9aa70beed"
+  },
+  "thales/runtime/libcppbor_external.so": {
+    "bytes": 137505,
+    "sha256": "9276f93c3cdbd8f2471b4bf81a0c1f842e9ad94f12d73a8f793f9a86139a6bf3"
+  },
+  "thales/runtime/libjc_keymint-thales.so": {
+    "bytes": 489985,
+    "sha256": "201b23d1e87861fc9acdbee998264c9449e2081de0a642ea9bf973b225fea5ed"
+  },
+  "thales/runtime/libjc_keymint_transport-thales.so": {
+    "bytes": 139689,
+    "sha256": "9c2518d7203afbb9307e39c4b09dbcb4d911456840d4855c7ed01bd9882e4321"
+  },
+  "thales/runtime/libjc_weaver_transport.so": {
+    "bytes": 141001,
+    "sha256": "f1cf1b098d16ce1f9220231466f14c4cda7251435b4547122918c668543d771a"
+  },
+  "thales/runtime/libkeymint_empty-thales.so": {
+    "bytes": 66761,
+    "sha256": "798235124c871e855bff639def088ab3c4cd460c35cb620a3c095f590c9567d9"
+  },
+  "thales/runtime/libweaver_empty-thales.so": {
+    "bytes": 66465,
+    "sha256": "64a08bd010a4d0e7440e92265da94f40eebae7e234c20de474b1ed22168c5da4"
+  },
+  "thales/runtime/vendor.xiaomi.hardware.miauthsecretd-V1-ndk.so": {
+    "bytes": 146857,
+    "sha256": "ed48208f2c3f6fdfac063daef529b2ee50903901d3647ed9006fcf5124eeb173"
+  },
+  "vibrator/firmware/0_click_P_RTP.bin": {
+    "bytes": 366,
+    "sha256": "7a13321753698d4aecc89cec34064e07cb9ae5375baa4274db825fef1e2b80de"
+  },
+  "vibrator/firmware/101_offlineCountdown_P_RTP.bin": {
+    "bytes": 14879,
+    "sha256": "f29afc9a6170dede2010de42ec8ecd2aa52bc37c196e9ffdeda95b568df4d21d"
+  },
+  "vibrator/firmware/102_sceneBombInjury_P_RTP.bin": {
+    "bytes": 545,
+    "sha256": "d2ddb124eb3cce174a4819c707b369b690c9b3c426a6579ed94801d7816c360f"
+  },
+  "vibrator/firmware/103_sceneBomb_P_RTP.bin": {
+    "bytes": 11177,
+    "sha256": "074be80e05ee1357d353a139d7380515218ce240997a2175d2aacd5451899cba"
+  },
+  "vibrator/firmware/104_doorOpen_P_RTP.bin": {
+    "bytes": 4255,
+    "sha256": "f30bb40b9d3274c21b14cb44b94b361a05cf50b69239902b43a316636f8d3ca0"
+  },
+  "vibrator/firmware/106_sceneStep_P_RTP.bin": {
+    "bytes": 1622,
+    "sha256": "ebedcdea1174638afa9d818c4f3f1b85849784905df2336350c3f64a39d61624"
+  },
+  "vibrator/firmware/107_crawl_P_RTP.bin": {
+    "bytes": 18835,
+    "sha256": "16eea8301bdf6d5cc3041a4dcc4e465517fee764ac05c739fb4f4e4b2873cfe2"
+  },
+  "vibrator/firmware/108_scopeOn_P_RTP.bin": {
+    "bytes": 2955,
+    "sha256": "744b7bb175309fe52fe5afd3e63fe56a7112cf3d65e25d9d01a7037506611345"
+  },
+  "vibrator/firmware/109_scopeOff_P_RTP.bin": {
+    "bytes": 3352,
+    "sha256": "9c7951350f41bfe12d73b723b2c919f2763290800821428ecd1a7e8241b28811"
+  },
+  "vibrator/firmware/10_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/110_magazineQuick_P_RTP.bin": {
+    "bytes": 9918,
+    "sha256": "f9a304ec42c8de9ead3a2ab5e986fb20a6ec3a303f8c6d48f9c6fb7ae62a1772"
+  },
+  "vibrator/firmware/111_grenade_P_RTP.bin": {
+    "bytes": 2322,
+    "sha256": "7ed1939f891c80cc9eec89de37cb6e71538cccdf0fbb729fb88e4a8a005b9bd6"
+  },
+  "vibrator/firmware/112_sceneGetshot_P_RTP.bin": {
+    "bytes": 928,
+    "sha256": "81aaf4900627e4c6d68f14f2c3520ad4e36fdb6f69a34c29ec66ab3a8b118018"
+  },
+  "vibrator/firmware/113_grenadeExplosion_P_RTP.bin": {
+    "bytes": 11072,
+    "sha256": "86aa5bb102269f53703dab3ad8e117a91b37fee5d15aae4b3f60eebb70b1f0a7"
+  },
+  "vibrator/firmware/114_punch_P_RTP.bin": {
+    "bytes": 3948,
+    "sha256": "b9fc3bfcc4f4be335665fc934962f7a42ea64255bf5a7a96f1bf3ed0f700ce5a"
+  },
+  "vibrator/firmware/115_pan_P_RTP.bin": {
+    "bytes": 3628,
+    "sha256": "f70f4bb9cd48740fd927ff22aff3bff367dc49e7fe56666697c13ac3713ad0a1"
+  },
+  "vibrator/firmware/116_bandage_P_RTP.bin": {
+    "bytes": 7060,
+    "sha256": "d76f85adad0b7366a09d577bf200d9d105dc9ac8d98112e3996223ea0115fcbf"
+  },
+  "vibrator/firmware/118_sceneJump_P_RTP.bin": {
+    "bytes": 1519,
+    "sha256": "a8b027450e1976dbcca7decc118ea2f443334535c7e7c1c6df71965697902265"
+  },
+  "vibrator/firmware/119_vehiclePlane_P_RTP.bin": {
+    "bytes": 98104,
+    "sha256": "cb0bc9d0b140ec975956396ef458c591df77408d1c3b40a801a4574b38591e2b"
+  },
+  "vibrator/firmware/11_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/120_sceneOpenparachute_P_RTP.bin": {
+    "bytes": 23149,
+    "sha256": "6a3066fb2c95e9dbd9927b2867b8d5c3df86311235fbd3419ba472be2df12bfd"
+  },
+  "vibrator/firmware/121_sceneCloseparachute_P_RTP.bin": {
+    "bytes": 22332,
+    "sha256": "a94f5fa02eba572523e464c6e88e03f5e2fea9ba60746b23b546c4259b2937f2"
+  },
+  "vibrator/firmware/122_vehicleCollision_P_RTP.bin": {
+    "bytes": 7381,
+    "sha256": "ac3ec35f28241419fc49c1a75a2e36249247386a903abd9739a37fb2f949aad5"
+  },
+  "vibrator/firmware/123_vehicleBuggy_P_RTP.bin": {
+    "bytes": 86023,
+    "sha256": "eb58fe216a63ee247563d039001733a1e68efb5a7962bf74d0458debf61d479c"
+  },
+  "vibrator/firmware/124_vehicleDacia_P_RTP.bin": {
+    "bytes": 110003,
+    "sha256": "f35b99129eacfd170b93955224b2947f9c9e5d93739669c8c07076c8977ed2ac"
+  },
+  "vibrator/firmware/125_vehicleMoto_P_RTP.bin": {
+    "bytes": 102931,
+    "sha256": "52dfa884266706640a105d161ba6ef9ae2756260f8c2e51f2e6fd2701c6035f6"
+  },
+  "vibrator/firmware/126_firearmsAkm_P_RTP.bin": {
+    "bytes": 2395,
+    "sha256": "bb7dab21ea2999c468341866749a846bfe5fb474d1056dad4613f8e7910a8677"
+  },
+  "vibrator/firmware/127_firearmsM16a4_P_RTP.bin": {
+    "bytes": 1681,
+    "sha256": "6cfecd4548a0d5dee6d76e8a8653ab620f6de7c571f15062c3b6db1d41390d67"
+  },
+  "vibrator/firmware/128_firearmsAwm_P_RTP.bin": {
+    "bytes": 39749,
+    "sha256": "7c203d6b6ae401b781b13f4cf50746b06570a2b6e98528d821c3326bc03f0537"
+  },
+  "vibrator/firmware/12_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/130_firearmsMini14_P_RTP.bin": {
+    "bytes": 2144,
+    "sha256": "9a0e59ddfc308e6c1dfccdce17635cfd8627cba2b0f8097a305888fd7c27324c"
+  },
+  "vibrator/firmware/131_firearmsVss_P_RTP.bin": {
+    "bytes": 868,
+    "sha256": "f4c2c77779032917345ba45e0bd974f7e83c0e19c77a07d6c6fb0d628486c61d"
+  },
+  "vibrator/firmware/132_firearmsQbz_P_RTP.bin": {
+    "bytes": 1835,
+    "sha256": "d7896d7bccf8e4cb26a8d7eeef25968c6ddf1467c82aecbbfd0a8dd59d1ed858"
+  },
+  "vibrator/firmware/133_firearmsUmp9_P_RTP.bin": {
+    "bytes": 1349,
+    "sha256": "97dfb0be45a6424cffee03986819f4609e109aacef18196eea896981f118a03d"
+  },
+  "vibrator/firmware/134_firearmsDp28_P_RTP.bin": {
+    "bytes": 1213,
+    "sha256": "b10754579d2b728e307406dee2685b6680d4c038371dd72156d57eedef6d989f"
+  },
+  "vibrator/firmware/135_firearmsS1897_P_RTP.bin": {
+    "bytes": 16342,
+    "sha256": "513b308632abedf4d99e0b79fbdc30a3aa79ad212d24a70bf339916d8496cebf"
+  },
+  "vibrator/firmware/137_firearmsP18c_P_RTP.bin": {
+    "bytes": 852,
+    "sha256": "5e1f74c3b32c592760e4aeefba2319e65dbe8954ce297bde0f0f4e9c9506cf67"
+  },
+  "vibrator/firmware/13_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/140_cfmKillOne_P_RTP.bin": {
+    "bytes": 1977,
+    "sha256": "8a7dd2f86fd6e65839f0ddb23356e405d8cdbc1e6b9d11a6f44bf8246c201acc"
+  },
+  "vibrator/firmware/141_cfmHeadshot_P_RTP.bin": {
+    "bytes": 3083,
+    "sha256": "cd65703d40a291ec47542ffe652dcb985d4683af75d5926eec4b12397dd80ffa"
+  },
+  "vibrator/firmware/142_cfmMultiKill_P_RTP.bin": {
+    "bytes": 5164,
+    "sha256": "13ceae5f4d82ad04f1b6c07b495262d2b26be44f2a414ec7fcc5500489374410"
+  },
+  "vibrator/firmware/143_cfmKillOneStrong_P_RTP.bin": {
+    "bytes": 2077,
+    "sha256": "8974e29f88cef9d087391be4b7d70776645be5043d0b9234d8cc274deedbc2e7"
+  },
+  "vibrator/firmware/144_cfmHeadshotStrong_P_RTP.bin": {
+    "bytes": 3059,
+    "sha256": "818b35444de1f10d3f11614274f8b4f95380779cbe1d8576337ab3ea2321daea"
+  },
+  "vibrator/firmware/145_cfmMultiKillStrong_P_RTP.bin": {
+    "bytes": 5142,
+    "sha256": "fe9e5d3d526e20a228fd6a88fac09584f9c59b93e374b0245a337c9c25224d65"
+  },
+  "vibrator/firmware/146_cfmWeaponGrenadeExplode_P_RTP.bin": {
+    "bytes": 5435,
+    "sha256": "7d3edfbbeebb509f1a193d9ae1d42eb7cc2df90f0c12e53dc0a451a0a4e0ac2b"
+  },
+  "vibrator/firmware/147_cfmWeaponGrenadeKillOne_P_RTP.bin": {
+    "bytes": 12798,
+    "sha256": "804a71f8a47a4e4d63c25e453915032c95b4c0aa7ecad3f815ca071bf1e4106e"
+  },
+  "vibrator/firmware/148_cfmImpactFleshNormal_P_RTP.bin": {
+    "bytes": 7480,
+    "sha256": "ee2f5ec23448bc455e3335b89f1577c043c10f18ae14df949d952020c2422062"
+  },
+  "vibrator/firmware/149_cfmWeaponC4Installed_P_RTP.bin": {
+    "bytes": 2143,
+    "sha256": "0492c6d8ff260a34c142165139b7cf444858e59b330e355271cf8b849f0675c7"
+  },
+  "vibrator/firmware/14_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/150_cfmHeroAppear_P_RTP.bin": {
+    "bytes": 7160,
+    "sha256": "6993ba8a9a383e9fc41c8aaba7e1e875509a650a43016f12e7f9befdf8bc7e16"
+  },
+  "vibrator/firmware/151_cfmUIRewardOpenBox_P_RTP.bin": {
+    "bytes": 26601,
+    "sha256": "17d518825a11bfae76f83642832ef4e6048fb87f58ac5fe38c062693fed0362a"
+  },
+  "vibrator/firmware/152_cfmUIRewardTask_P_RTP.bin": {
+    "bytes": 16463,
+    "sha256": "91c672fd5669326a27fe111ffd878ff45470a32f03ec9e0ddc7f226d3cac5368"
+  },
+  "vibrator/firmware/153_cfmWeaponBLTShoot_P_RTP.bin": {
+    "bytes": 9466,
+    "sha256": "e02bde06b3df74c9302575f7b21a3a55c7cabfa3f50c9ecfa9607529ac782fa5"
+  },
+  "vibrator/firmware/154_Atlantis_P_RTP.bin": {
+    "bytes": 252000,
+    "sha256": "49f2ceccf6797cdd269877b57472b3354f9ffd39ae931215e26a2e856edc2182"
+  },
+  "vibrator/firmware/155_DigitalUniverse_P_RTP.bin": {
+    "bytes": 135530,
+    "sha256": "cd879024a1a874036ce8909c410195c5e636a45b2ba92d30fdf5908bbdbd9def"
+  },
+  "vibrator/firmware/156_Reveries_P_RTP.bin": {
+    "bytes": 161131,
+    "sha256": "a14b83bee2608b706306aa02cdc26b7c86cb514b0f7cab3f1ec1ea28ab8e9b9c"
+  },
+  "vibrator/firmware/157_fodMotionTriang_P_RTP.bin": {
+    "bytes": 12423,
+    "sha256": "d63c5dc4206c3c9aabe27eed80f6fa44918c664748169956223f57cec6e3d0e2"
+  },
+  "vibrator/firmware/158_fodMotionFlare_P_RTP.bin": {
+    "bytes": 14879,
+    "sha256": "65829b0d6ae9223aacfaf32d5fb5c5d63497445ba30b1039b2700eb6403dbe19"
+  },
+  "vibrator/firmware/159_fodMotionRipple_P_RTP.bin": {
+    "bytes": 14004,
+    "sha256": "1451ed1e1ad8ffdfd8ec0cf0eee6d64de6628bd52704f01c13c006b8c97b6be8"
+  },
+  "vibrator/firmware/15_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/160_fodMotionSpiral_P_RTP.bin": {
+    "bytes": 17119,
+    "sha256": "ee70b07afb25e9822f5d42bcbb79b63d563d9357f7db97a7fe0c78c9070f45d3"
+  },
+  "vibrator/firmware/161_gameboxLaunch_P_RTP.bin": {
+    "bytes": 55293,
+    "sha256": "37a3e47af379b4343f2ce840ce23ca17f736fde87e258cdf3af1f8756dd5a899"
+  },
+  "vibrator/firmware/162_GestureBackPull_P_RTP.bin": {
+    "bytes": 735,
+    "sha256": "42111501a3cb72dbe2189ae02af94f9b81b5915444316629b02d640543109414"
+  },
+  "vibrator/firmware/163_GestureBackRelease_P_RTP.bin": {
+    "bytes": 559,
+    "sha256": "996eef99da6602fc6cbad469aa3b66c0885755570c0805f89c29d2ebe591195c"
+  },
+  "vibrator/firmware/164_alert_P_RTP.bin": {
+    "bytes": 4089,
+    "sha256": "c1f0791d3db117490f0ef218728cb8b14f0d4b0e592aed414c3fee380c5914be"
+  },
+  "vibrator/firmware/165_feedbackNegativeLight_P_RTP.bin": {
+    "bytes": 2812,
+    "sha256": "a7a0bdf8273a54c3984a15b9afb61df209e932b0c19587bbd2206c4527ba815f"
+  },
+  "vibrator/firmware/166_feedbackNeutral_P_RTP.bin": {
+    "bytes": 344,
+    "sha256": "418cdc1525b9da81054531a2eea11f30bff9d3d7a566f8ed9650c4618e913323"
+  },
+  "vibrator/firmware/167_feedbackPositive_P_RTP.bin": {
+    "bytes": 3298,
+    "sha256": "58effa59055aa83d331b2922edcc8640d46cb15b28105b4472488caa2f3620c5"
+  },
+  "vibrator/firmware/168_fingerprintRecord_P_RTP.bin": {
+    "bytes": 735,
+    "sha256": "892c9964579f340d0ea3cf766b34a75f6b18d3af22f2bd7c1d23090b5ca5b9d9"
+  },
+  "vibrator/firmware/169_lockdown_P_RTP.bin": {
+    "bytes": 1543,
+    "sha256": "5bee99f63ef52d126081dc8a9be4e5ef80f4af76ea9fa4c40d973904b8545dca"
+  },
+  "vibrator/firmware/16_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/170_slidingDamping_P_RTP.bin": {
+    "bytes": 4714,
+    "sha256": "27bb57bdec7e54360f2bef3c0b70d006b5fdeac293aa9b59d3ea7b85d3dff1ce"
+  },
+  "vibrator/firmware/171_todoAlldone_P_RTP.bin": {
+    "bytes": 10664,
+    "sha256": "795c88517b5a5c470f6b38fbf6b7168df50e1a4df74ccea825074e4a18d5a3a0"
+  },
+  "vibrator/firmware/172_uninstallAnimationIcon_P_RTP.bin": {
+    "bytes": 5121,
+    "sha256": "893247fe42f1db1db44fe1ed8b711c6e60699d672fdba7cb97f68df48dc334e6"
+  },
+  "vibrator/firmware/173_signalButtonHighlight_P_RTP.bin": {
+    "bytes": 2381,
+    "sha256": "465db83a474624d6ca1b5b184c1827ef24ba6e734efaf304bce71305948b5ce6"
+  },
+  "vibrator/firmware/174_signalButtonNegative_P_RTP.bin": {
+    "bytes": 3332,
+    "sha256": "d9269b43240fad221415410b61d4761bbd339eca778d8029401a81c61cd0822f"
+  },
+  "vibrator/firmware/175_signalButton_P_RTP.bin": {
+    "bytes": 3530,
+    "sha256": "480f6dc99e8bfa643937a8912acb9fb4dc0dbd2979235bffcba5d156ad8f972d"
+  },
+  "vibrator/firmware/176_signalClockHigh_P_RTP.bin": {
+    "bytes": 6487,
+    "sha256": "9d0f4104966de0c885d94270623529764711e86b40eecb7a037b3c0d56adb752"
+  },
+  "vibrator/firmware/177_signalClock_P_RTP.bin": {
+    "bytes": 21483,
+    "sha256": "7b9d4866f7b7e1637842e5e488959b27acdec15ff095f0b6f5846395f7fafcb8"
+  },
+  "vibrator/firmware/178_signalClockUnit_P_RTP.bin": {
+    "bytes": 293,
+    "sha256": "b16d0990c863f773e5fede1717972107970066bd048484d919871f47ab6932ab"
+  },
+  "vibrator/firmware/179_signalInputbox_P_RTP.bin": {
+    "bytes": 7922,
+    "sha256": "5112453b5d668c54fba791c426026145edbdcb38a9cfe072e665379fd5169ab5"
+  },
+  "vibrator/firmware/17_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/180_signalKeyHigh_P_RTP.bin": {
+    "bytes": 3530,
+    "sha256": "480f6dc99e8bfa643937a8912acb9fb4dc0dbd2979235bffcba5d156ad8f972d"
+  },
+  "vibrator/firmware/181_signalKeyUnit_P_RTP.bin": {
+    "bytes": 312,
+    "sha256": "866212d1fea1d62a4ab1122fd7ca2bbdc16a785382f502172b8659b724a10019"
+  },
+  "vibrator/firmware/182_signalListHighlight_P_RTP.bin": {
+    "bytes": 3984,
+    "sha256": "7c1ea693b851f0e2372381b2c6eadd146994f3613e0f613d2149e20ff48a44ac"
+  },
+  "vibrator/firmware/183_signalList_P_RTP.bin": {
+    "bytes": 288,
+    "sha256": "12c308f91c9dfaf63f1a60d3964861168b6671292c485c422be4c89c8c6f0a4d"
+  },
+  "vibrator/firmware/184_signalPicker_P_RTP.bin": {
+    "bytes": 7435,
+    "sha256": "40f0ac617244efb6bb805e1ca9fb28d3e0380b839dfc5a3f71bde82caef9ee1a"
+  },
+  "vibrator/firmware/185_signalPopup_P_RTP.bin": {
+    "bytes": 4022,
+    "sha256": "3b73ca1089ee2689aba09ba8700afbf0ae32e3e33fe947260d7a8310beda3ee9"
+  },
+  "vibrator/firmware/186_signalSeekbar_P_RTP.bin": {
+    "bytes": 5424,
+    "sha256": "c0a64c68fc3c0f218c8a7bcff6e3f326a8d6e58064bea7e4a553e120b84fbbb5"
+  },
+  "vibrator/firmware/187_signalSwitch_P_RTP.bin": {
+    "bytes": 2079,
+    "sha256": "1d66d47d9342a9bcac38a9ef9579c49746dc2e7202d310b6ab0725fd2b592e6d"
+  },
+  "vibrator/firmware/188_signalTab_P_RTP.bin": {
+    "bytes": 602,
+    "sha256": "3e92889ba4ac25fed3db94cda2bb62d59155add58f5b97375de908c0590afedf"
+  },
+  "vibrator/firmware/189_signalText_P_RTP.bin": {
+    "bytes": 2290,
+    "sha256": "f3b4982480cfe9b66f6e41492127097a1ea33e10fb4196f4fe0941056d4f1a9b"
+  },
+  "vibrator/firmware/18_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/190_signalTransitionLight_P_RTP.bin": {
+    "bytes": 5112,
+    "sha256": "493ded29f3b556d14f86a6c3e3f9cf7f5c6f7c957831a06f0bfea0ddc0a55d62"
+  },
+  "vibrator/firmware/191_signalTransition_P_RTP.bin": {
+    "bytes": 12240,
+    "sha256": "c92a03d5ff62752b674f52cece5e19d87146a9efa5268e2c07493893b13990bf"
+  },
+  "vibrator/firmware/192_hapticsVideo_RTP.bin": {
+    "bytes": 973476,
+    "sha256": "e23cec7b1902740d5c2755e84457a9ebf02cb2de48205b5b40f426d91188de25"
+  },
+  "vibrator/firmware/19_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/1_doubelClick_P_RTP.bin": {
+    "bytes": 364,
+    "sha256": "ec1d845cf8ad2814a029249f5e59b51ac660f28fa97632ee96b579bc2a677a18"
+  },
+  "vibrator/firmware/201_BoundaryBounce_P_RTP.bin": {
+    "bytes": 334,
+    "sha256": "6dac80029032ec819aba88ded4b0ecf072cc609c3366d4a4e76b0beef55efdc5"
+  },
+  "vibrator/firmware/202_BoundaryBottom_P_RTP.bin": {
+    "bytes": 339,
+    "sha256": "d00aaf7ac69714d4530c27647a7b72bfab607a3c2abea2ca9666e3c4271a12c0"
+  },
+  "vibrator/firmware/203_BoundaryTop_P_RTP.bin": {
+    "bytes": 492,
+    "sha256": "1da8b257e1785d7e351d0110103693967d707cb001b524743a852b12b7fc8dd6"
+  },
+  "vibrator/firmware/204_SlideTag_P_RTP.bin": {
+    "bytes": 3388,
+    "sha256": "c81c0f7b22268b27878a0c9864aaadf921f40bc4bb34af718a2ee72f1a278a4b"
+  },
+  "vibrator/firmware/205_SuperPositive_P_RTP.bin": {
+    "bytes": 10288,
+    "sha256": "a493f69da160ee7832d55f362b8eedc0dc2d7d6d7a384b5dc41ba8d37b66f824"
+  },
+  "vibrator/firmware/206_Positive_P_RTP.bin": {
+    "bytes": 2391,
+    "sha256": "2446650401a357a4a1742748ccbf2e9982ea8967bfbe79d97e6b87a0109455a0"
+  },
+  "vibrator/firmware/207_Negative_P_RTP.bin": {
+    "bytes": 2231,
+    "sha256": "09f50129d909490f3e0b6bd0d5711d5755dd6ae9bef03d44e673c2601d2c5047"
+  },
+  "vibrator/firmware/208_Mute_P_RTP.bin": {
+    "bytes": 6165,
+    "sha256": "d7c253c98fb86afe2fe3ac7f61ef1d0449fa64150b6b87b67607018a12e98c06"
+  },
+  "vibrator/firmware/209_ScreenLock_P_RTP.bin": {
+    "bytes": 1440,
+    "sha256": "f3c7b74f7c3f573d5afee4f5d8f1eeec7f8c1fe6606c889f6d7d070c51d70d67"
+  },
+  "vibrator/firmware/20_ringTone4_RTP.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/210_FingerprintUnlock_P_RTP.bin": {
+    "bytes": 687,
+    "sha256": "c623f67575b05c6e78fcf915beda6e12d59bef397119b9141744ba2c9e6f4eca"
+  },
+  "vibrator/firmware/211_Charge_P_RTP.bin": {
+    "bytes": 5529,
+    "sha256": "846bf1316ef6551d4f68f9b825744b1822ff63b9458e4b3f32dff13eeef3a035"
+  },
+  "vibrator/firmware/212_NotificationCleanup_P_RTP.bin": {
+    "bytes": 3793,
+    "sha256": "1ea42fc7d9b3a4e4c692d21d104ff1dafcfe1817e6c8ac20793b3bbb97673aee"
+  },
+  "vibrator/firmware/213_ProcessCleanup_P_RTP.bin": {
+    "bytes": 3793,
+    "sha256": "e1d07a5a173aaa498a7208f72af2c6a23f28d799040110feb0b9254f4dd9b92a"
+  },
+  "vibrator/firmware/214_APPUninstallation_P_RTP.bin": {
+    "bytes": 5704,
+    "sha256": "876fbe63c90081dcea28732a8d38cf08356d2f6414973079d56ea68be9356be0"
+  },
+  "vibrator/firmware/215_GameBoxStartup_P_RTP.bin": {
+    "bytes": 55915,
+    "sha256": "367ff1eb3f0c533644f7527679522494bae494cfdd8a0f91a722b6813fad388d"
+  },
+  "vibrator/firmware/216_EdittingMode_P_RTP.bin": {
+    "bytes": 5532,
+    "sha256": "2bf916950acbc72f3f45227e7400f60fdb9eafc647e5bc3d0a5f20e04d226b04"
+  },
+  "vibrator/firmware/217_CameraShutter_P_RTP.bin": {
+    "bytes": 309,
+    "sha256": "c91b80a0332c0f37ad4d1c81e3eb769892b49184babca55c39b3ba0c75f9a796"
+  },
+  "vibrator/firmware/23_Candy_P_RTP.bin": {
+    "bytes": 354482,
+    "sha256": "766c59ad94482dcc05e11e77d3e67ef8bb8aa4225452cb20ac402e3d46f512f2"
+  },
+  "vibrator/firmware/24_Carousel_P_RTP.bin": {
+    "bytes": 968978,
+    "sha256": "53889463bea18036bb24045b3175408b8c660759cc10fb03a7a3732e36dcc076"
+  },
+  "vibrator/firmware/25_Celesta_P_RTP.bin": {
+    "bytes": 529441,
+    "sha256": "707fca8f571146a3db7a8a5453e9b7e539464d01fc441f742bb7ac11a6ef0450"
+  },
+  "vibrator/firmware/26_Childhood_P_RTP.bin": {
+    "bytes": 402244,
+    "sha256": "cd7e1a699cb9abcdb20765e1f060d5cfad5056d0953d5eec166628b0284b60b8"
+  },
+  "vibrator/firmware/27_Country_P_RTP.bin": {
+    "bytes": 363465,
+    "sha256": "c390da9dfe8384cdd065791bb5825e249bd6c7b72d96aede64ac124f60e12219"
+  },
+  "vibrator/firmware/28_Cowboy_P_RTP.bin": {
+    "bytes": 254224,
+    "sha256": "ce7274181455e9fb6b08897233ef6eb2689f2d11b0bd1c243d53f5ec54b66bb0"
+  },
+  "vibrator/firmware/2_tick_P_RTP.bin": {
+    "bytes": 492,
+    "sha256": "40d760db4867e377bc3aad673f52f93728d8381ef2ca9f7bc7bce563978b5d7e"
+  },
+  "vibrator/firmware/30_Fairyland_P_RTP.bin": {
+    "bytes": 406269,
+    "sha256": "872e7556046f7e88aeb7660dfe9cbad9fbbc03e9f3554f7d12713462de0d1152"
+  },
+  "vibrator/firmware/31_Fantasy_P_RTP.bin": {
+    "bytes": 384039,
+    "sha256": "4c4765236309921803ac7a014e2780caf751a9586e3c4ef21bfa1ebb17ed7fe1"
+  },
+  "vibrator/firmware/32_FieldTrip_P_RTP.bin": {
+    "bytes": 233760,
+    "sha256": "5ef0d5abd2d6a6a5ee258a682eec590a6eb96d433246f19009cf49ec88dcd7b9"
+  },
+  "vibrator/firmware/33_Glee_P_RTP.bin": {
+    "bytes": 346195,
+    "sha256": "55123b0a95001d6f13c02802f92794f6e0de02331dfe15e8963793f5a9fef06a"
+  },
+  "vibrator/firmware/35_IceLatte_P_RTP.bin": {
+    "bytes": 432120,
+    "sha256": "7ef184f03044382b655f56e4c6b06a607fc8756a011eaf1f25988db2f26ecc93"
+  },
+  "vibrator/firmware/36_KungFu_P_RTP.bin": {
+    "bytes": 188588,
+    "sha256": "daf5e32a6bbe7fde6117114a6c3ddc27677e88d2fb982c9893b5f3a47f54e551"
+  },
+  "vibrator/firmware/38_Lollipop_P_RTP.bin": {
+    "bytes": 302503,
+    "sha256": "24d65dededf8fcfd2f42b2a3479b05e1862bc86b67a854dbfa2f81ae8cbfc6b2"
+  },
+  "vibrator/firmware/39_MiMix2_P_RTP.bin": {
+    "bytes": 767817,
+    "sha256": "3179195ec19e64d9bca8183a244b12a14d51e693a95541c9ae6f04f8645fe0f1"
+  },
+  "vibrator/firmware/3_thud_P_RTP.bin": {
+    "bytes": 343,
+    "sha256": "d2e4f7ffd582d7ba73417bf078aaf8638a93b0ddf078388d0b241551d5021427"
+  },
+  "vibrator/firmware/401_micon_P_RTP.bin": {
+    "bytes": 3825,
+    "sha256": "f3cf014bb35b5505fae28bd274f7b9a8944bc6cc7d00eee0fbfe295223ae4f0e"
+  },
+  "vibrator/firmware/402_cardslide_P_RTP.bin": {
+    "bytes": 3950,
+    "sha256": "3dddbd0e0c1125749492aa440cbee9f91c74fd3e6a390225a13c48faa8560600"
+  },
+  "vibrator/firmware/403_Negative_P_RTP.bin": {
+    "bytes": 5689,
+    "sha256": "125fe855d51844f00dca52d3d2db3dc590df8ad400c9f63017ce82bca732238f"
+  },
+  "vibrator/firmware/404_RTP.bin": {
+    "bytes": 2712,
+    "sha256": "bc9ac0ca3387a1867be9c07d9adc09f51acb47d71517f8fa0212530c810fa6e8"
+  },
+  "vibrator/firmware/405_answer1_P_RTP.bin": {
+    "bytes": 206,
+    "sha256": "88861df08087e1a85992c84bcceaec8d43cdbda4df51fe471d100c82a17e6154"
+  },
+  "vibrator/firmware/406_answer2_P_RTP.bin": {
+    "bytes": 260,
+    "sha256": "4796a0211888ad4ab92276ae84a8bdc98923d3f3885f2439c40fabe199b3743a"
+  },
+  "vibrator/firmware/407_like_P_RTP.bin": {
+    "bytes": 6930,
+    "sha256": "a946ebb92c9b91cf72f2424969184105b9f47dfcd935cdab80a8548553e3a7b1"
+  },
+  "vibrator/firmware/408_dislike_P_RTP.bin": {
+    "bytes": 528,
+    "sha256": "381003a4e399ce8e1ca03ec135324911eeb08eb62a6e4abff7b85737e5d6fc07"
+  },
+  "vibrator/firmware/40_Mi_P_RTP.bin": {
+    "bytes": 446131,
+    "sha256": "5edd0e013e55a6e3f8cdf09ef74f34f47e51354e28b11f82aff78092c15efaed"
+  },
+  "vibrator/firmware/410_longpress_P_RTP.bin": {
+    "bytes": 423,
+    "sha256": "0c638367f6736cfd63ccd85cd1559ade1f75f73afb2cc7f280642147d9038c5e"
+  },
+  "vibrator/firmware/41_MiHouse_P_RTP.bin": {
+    "bytes": 722132,
+    "sha256": "6dd1712c876bddb7223c676f08e52cfc7eabddeceb4800f99110c338f2d65b64"
+  },
+  "vibrator/firmware/42_MiJazz_P_RTP.bin": {
+    "bytes": 955946,
+    "sha256": "f652ac200606494fcee45a4725227cc412b7dd5210448646c356d2c2924e8e9d"
+  },
+  "vibrator/firmware/43_MiRemix_P_RTP.bin": {
+    "bytes": 467988,
+    "sha256": "e0c56ef32305d005638c8ea565c888445b869d608a550afa83f92a4b8b11ec59"
+  },
+  "vibrator/firmware/44_MountainSpring_P_RTP.bin": {
+    "bytes": 204868,
+    "sha256": "9757d3f556c77b4652d6bfa5573e75389c77811c482be71b8b4f1e857169f7db"
+  },
+  "vibrator/firmware/45_Orange_P_RTP.bin": {
+    "bytes": 232767,
+    "sha256": "3afafdccd9b7cb95478c82af375cba88de6f2f3f731815b3816e66355e072df6"
+  },
+  "vibrator/firmware/46_WindChime_P_RTP.bin": {
+    "bytes": 41270,
+    "sha256": "961525a7cf1d93c08d28331490efaa3316b7c1f2f3a5cf70f18d1e96b970c18f"
+  },
+  "vibrator/firmware/47_SpaceAge_P_RTP.bin": {
+    "bytes": 403721,
+    "sha256": "b5b257630e136214f1e9e20c9a6a89614f0b40f4e9287dbe7d1f5b83dd3fd6ea"
+  },
+  "vibrator/firmware/48_ToyRobot_P_RTP.bin": {
+    "bytes": 450780,
+    "sha256": "44440a681145345f74882d6ad6d90789ea1b626d798cae2f054c504e0e9f7558"
+  },
+  "vibrator/firmware/49_Vigor_P_RTP.bin": {
+    "bytes": 341343,
+    "sha256": "b46c462e11233eccae8b8103c716b285269dd052462fb5f6dda9b468aa441e41"
+  },
+  "vibrator/firmware/4_pop_P_RTP.bin": {
+    "bytes": 334,
+    "sha256": "b3dc8dc59cecdb9fa5eb6246e1b1f5882f74ed0e8454831229834a5a7116001e"
+  },
+  "vibrator/firmware/50_Bottle_P_RTP.bin": {
+    "bytes": 23848,
+    "sha256": "fb9cb98c78c9f2dcac8f56044f6a184ee006e6875c5924267ed81e4f055fc4fb"
+  },
+  "vibrator/firmware/51_Bubble_P_RTP.bin": {
+    "bytes": 27851,
+    "sha256": "f33dbcddfde3dc81775fbb2754de419db7cf47a65d4557415d1e335632fe4c15"
+  },
+  "vibrator/firmware/521_AcousticGuitar_P_RTP.bin": {
+    "bytes": 577722,
+    "sha256": "2ee4873fdc6cf3853391e815a59a704a20173716fffe0e5467c7abc7db87686e"
+  },
+  "vibrator/firmware/52_Bullfrog_P_RTP.bin": {
+    "bytes": 50295,
+    "sha256": "9ea04fe70d25cde8df6ba4291e89cff38bdf3449ea22d77067e715cf6c51f2cb"
+  },
+  "vibrator/firmware/53_Burst_P_RTP.bin": {
+    "bytes": 20969,
+    "sha256": "f4519b8543ade876ae74703481df1bd6419e5ffe075b600e7ec7a1fa6366f60b"
+  },
+  "vibrator/firmware/54_Chirp_P_RTP.bin": {
+    "bytes": 38528,
+    "sha256": "840b3822a17f2960c1bfdc96a2353e054c9e615902ba4dabebec1517afa028c7"
+  },
+  "vibrator/firmware/55_Clank_P_RTP.bin": {
+    "bytes": 5527,
+    "sha256": "2d90f8df967e287bb6496f277ed8d0fcebc75589e0da2996f86ed581ff12b4a6"
+  },
+  "vibrator/firmware/56_Crystal_P_RTP.bin": {
+    "bytes": 18030,
+    "sha256": "c7b59e90a7eac4cc4317451aebb9eb4d3d8f955085510431c01eee9f6a035b31"
+  },
+  "vibrator/firmware/57_FadeIn_P_RTP.bin": {
+    "bytes": 5151,
+    "sha256": "e40f4b93000b5dedbc77b57a3be4b3cd9d5ab10d64f0bfd8a77f61e9c3432135"
+  },
+  "vibrator/firmware/58_FadeOut_P_RTP.bin": {
+    "bytes": 30232,
+    "sha256": "6736cb98fcff8c69d5db267dc28b84eca960b75d8dbbf734bcb77b1a2e71a155"
+  },
+  "vibrator/firmware/59_Flute_P_RTP.bin": {
+    "bytes": 40024,
+    "sha256": "a89bc8f0c46191cb08f46408eb0d65675582b15beab3e5c96e04df6fade1a824"
+  },
+  "vibrator/firmware/5_heavyClick_P_RTP.bin": {
+    "bytes": 261,
+    "sha256": "8ad229c397fb9a4401dd802f89e7cc07e0ceb7a3395054c58574d4aecd85926b"
+  },
+  "vibrator/firmware/60_Fresh_P_RTP.bin": {
+    "bytes": 9911,
+    "sha256": "47bbfd61b8fd4adea7740ecc704e7731f3e161e3acdf0eea4db2c923e2bc0d16"
+  },
+  "vibrator/firmware/61_Frog_P_RTP.bin": {
+    "bytes": 30870,
+    "sha256": "56dfefd7ba5ecc2ea935d4e9a91f9ae752392cab285b51a886542375d8324f65"
+  },
+  "vibrator/firmware/62_Guitar_P_RTP.bin": {
+    "bytes": 123020,
+    "sha256": "c79f46e93a37c0a27fdd9913d078a4f3545ab4a3401104e65bedd9a0c9e4a93d"
+  },
+  "vibrator/firmware/63_Harp_P_RTP.bin": {
+    "bytes": 46324,
+    "sha256": "bd9cf18e14bbafa1dfa71b557985e093462f765dc07fe5fa6a579889b0c182d3"
+  },
+  "vibrator/firmware/64_IncomingMessage_P_RTP.bin": {
+    "bytes": 15106,
+    "sha256": "c536e504d0466e2d2d3f9fc22d7077dc8138dec947465e497c116c4c38c395a2"
+  },
+  "vibrator/firmware/65_MessageSent_P_RTP.bin": {
+    "bytes": 9288,
+    "sha256": "9fd199080e1bdf411ef88331545c286b7fc27d7fa572e4bf3ed6888f71e7d410"
+  },
+  "vibrator/firmware/66_Moment_P_RTP.bin": {
+    "bytes": 9304,
+    "sha256": "5538e9971e7f7c9742bbd72cae26fb1c0eb43a69a6bfce0a7ebde2d1264cf1a2"
+  },
+  "vibrator/firmware/67_NotificationXylophone_P_RTP.bin": {
+    "bytes": 9892,
+    "sha256": "690378a997f1061ae843ff72adb4935243e478fa4919c36cbf27d7f9b4b63546"
+  },
+  "vibrator/firmware/68_Potion_P_RTP.bin": {
+    "bytes": 22985,
+    "sha256": "7a228f4045a6c9e351e8dbd5bd728c52dd20057d64d089d28b0aaaa9611a113e"
+  },
+  "vibrator/firmware/69_Radar_P_RTP.bin": {
+    "bytes": 18810,
+    "sha256": "a470b3b060eb7c654450b3bbe34f1728daea3c350de8c639fb5b8f539a9d11a0"
+  },
+  "vibrator/firmware/6_ringTone1_P_RTP.bin": {
+    "bytes": 364,
+    "sha256": "f7c9442cf9b87d885a0faadad75b88ebf53bcd4c9d1c1d979b36a1c3b52e7a9b"
+  },
+  "vibrator/firmware/70_Spring_P_RTP.bin": {
+    "bytes": 24347,
+    "sha256": "26d907311abdefc04a1acbe47f06067fd0f515a23409a603d455f61880926b1b"
+  },
+  "vibrator/firmware/71_Swoosh_P_RTP.bin": {
+    "bytes": 21338,
+    "sha256": "10a4b0d908e5a7516c8e48fd25afc744e6da802090d621723b58248a6487f967"
+  },
+  "vibrator/firmware/72_GestureUpSlide_P_RTP.bin": {
+    "bytes": 4985,
+    "sha256": "8294a5a344a46d0c2f6039e457aeacd374331e2e91f245d195ce3f87faa4ea5e"
+  },
+  "vibrator/firmware/73_fodMotionPlanet_P_RTP.bin": {
+    "bytes": 16210,
+    "sha256": "e3d57e973b8b813083375d829512b6e9356ff225d2122ef9e7f66077854d3884"
+  },
+  "vibrator/firmware/74_ChargeWire_P_RTP.bin": {
+    "bytes": 16296,
+    "sha256": "366d7fc716b98933c70ea4ed2aed2aba2711d6d9ad1558052fb589d54ebb65ee"
+  },
+  "vibrator/firmware/75_ChargeWireless_P_RTP.bin": {
+    "bytes": 20380,
+    "sha256": "68430a4e4b47f92693986e93e8232a241db7e8bc7f03a4fa7f69ea2196e40c07"
+  },
+  "vibrator/firmware/76_UnlockFailed_P_RTP.bin": {
+    "bytes": 6422,
+    "sha256": "29af94054bd77a33ea69428c7c851b5902c04d47aae622cd56e459cb7ae9e947"
+  },
+  "vibrator/firmware/77_fodMotion1_P_RTP.bin": {
+    "bytes": 7205,
+    "sha256": "74bf85f1cd4a9c5c7150830fe3c855e483a5d334e25461f192291db8284d34ab"
+  },
+  "vibrator/firmware/78_fodMotion2_P_RTP.bin": {
+    "bytes": 27331,
+    "sha256": "79507b825d51de8f0e835588f1f97c0565bda87593fd3c1ad7361ae16d8ea5e6"
+  },
+  "vibrator/firmware/79_fodMotion3_P_RTP.bin": {
+    "bytes": 10979,
+    "sha256": "c5b3bff3ddee2d9181c0ea214a06ccad67b4a2c1355904413398107a2609d860"
+  },
+  "vibrator/firmware/7_ringTone2_P_RTP.bin": {
+    "bytes": 288,
+    "sha256": "b43df3aa6ec8e0be8f8fef89f65e59f688b7c603c9e66c4a9340b5aa23083f3b"
+  },
+  "vibrator/firmware/80_fodMotion4_P_RTP.bin": {
+    "bytes": 16099,
+    "sha256": "03072b86c32c12943866a98c55d5941bc70bdb61fb48d99f51e18764732356b4"
+  },
+  "vibrator/firmware/81_fodMotionAurora_P_RTP.bin": {
+    "bytes": 29413,
+    "sha256": "197d3621d6f4f2ce1d1e4996832af28194f92d22dc456078145952e3415755f8"
+  },
+  "vibrator/firmware/82_FaceIDWrong2_P_RTP.bin": {
+    "bytes": 6394,
+    "sha256": "849e4da2eebd9e51c0945926c541267f59c5530dc4338096dc12e43f1f8fde0e"
+  },
+  "vibrator/firmware/83_uninstallAnimation_P_RTP.bin": {
+    "bytes": 7388,
+    "sha256": "6823ed916d64baae8ac6c7f6974550fae104592a554b2b885681aa70e3cdcf28"
+  },
+  "vibrator/firmware/84_uninstallDialog_P_RTP.bin": {
+    "bytes": 183,
+    "sha256": "106b9a2b1b6cd81d1b3c66b4e26e6d4304b0f3d0f8eda435abf7880add829e9f"
+  },
+  "vibrator/firmware/85_screenshot_P_RTP.bin": {
+    "bytes": 2016,
+    "sha256": "137b759f9ac4fda8a5329d23e4615aabc57a4a67e45676f3775386e6291a98c5"
+  },
+  "vibrator/firmware/86_lockscreenCameraEntry_P_RTP.bin": {
+    "bytes": 232,
+    "sha256": "1b665bc5344a7f9a60b5c461e0a7f5bc227ae638af30a4a253760290ddd9c36e"
+  },
+  "vibrator/firmware/87_launcherEdit_P_RTP.bin": {
+    "bytes": 8166,
+    "sha256": "6c85055a3c6b5215692b48087f68bcfec7a2485bf902a2a3842baa95b55d91b1"
+  },
+  "vibrator/firmware/88_launcherIconSelection_P_RTP.bin": {
+    "bytes": 366,
+    "sha256": "b2c21cde115e678ba24f1def8d3978ea720a03f36cf5343dfffcb577ab6f771e"
+  },
+  "vibrator/firmware/8_ringTone3_P_RTP.bin": {
+    "bytes": 458,
+    "sha256": "bb2824eec907d19c6c5e9012c1ece1ed57c311c7192268ae5c44a9a19f395ab9"
+  },
+  "vibrator/firmware/90_taskCleanAll_P_RTP.bin": {
+    "bytes": 7093,
+    "sha256": "bf5148a872bd0bfe1518a371011f15c09f4a93c0896957bb69b0966425f6488e"
+  },
+  "vibrator/firmware/91_newIconFolder_P_RTP.bin": {
+    "bytes": 193,
+    "sha256": "9b3b981975b7986cf387dbda3901446f1b9ce2a0c269f9f361e40a919f8739c5"
+  },
+  "vibrator/firmware/92_notificationRemove_P_RTP.bin": {
+    "bytes": 234,
+    "sha256": "e77ccf466d4e679a6dbad5c204e87823c4c728d1ec126914a88f418701ca6384"
+  },
+  "vibrator/firmware/93_notificationCleanall_P_RTP.bin": {
+    "bytes": 7093,
+    "sha256": "bf5148a872bd0bfe1518a371011f15c09f4a93c0896957bb69b0966425f6488e"
+  },
+  "vibrator/firmware/96_nfcCard_P_RTP.bin": {
+    "bytes": 5971,
+    "sha256": "a67919d1ba8b8f91b1c4c129af71909217f218da42699d345c644ff87e2a29e7"
+  },
+  "vibrator/firmware/98_nfcCardSlow_P_RTP.bin": {
+    "bytes": 49791,
+    "sha256": "5838e0aa6b6ddbfb80551bff49b5048f922d56464ae67a77a74700944b478026"
+  },
+  "vibrator/firmware/99_POCO_P_RTP.bin": {
+    "bytes": 556359,
+    "sha256": "ca558cf5d308c4ea2f8340667567aefc388e278131340de0e6329c0622d16bae"
+  },
+  "vibrator/firmware/9_ringTone4_P_RTP.bin": {
+    "bytes": 340,
+    "sha256": "c7a623956de7e3b8d6d3cd8df2c8321796f046a6282ac2a15a7476f44ca81c6f"
+  },
+  "vibrator/firmware/effect0.bin": {
+    "bytes": 1484,
+    "sha256": "fc2daef135732693b961534dbe304122e2069c87c5d06030b88b0b0922890088"
+  },
+  "vibrator/firmware/effect1.bin": {
+    "bytes": 1472,
+    "sha256": "8446dec9ce7bcb6da991e0a808cc56b133fa052cf237c905806b443bb026dbcf"
+  },
+  "vibrator/firmware/effect10.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect100.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect101.bin": {
+    "bytes": 59514,
+    "sha256": "7c07693aab1e5a3a09de528f754601af313153fb1394698e80b29d9c2246f855"
+  },
+  "vibrator/firmware/effect102.bin": {
+    "bytes": 2178,
+    "sha256": "52bfb7c4feb88a15f0972d7f31373fa01b2e7df32b34b16b11b6f9d5a5bb6ff7"
+  },
+  "vibrator/firmware/effect103.bin": {
+    "bytes": 44706,
+    "sha256": "c9ff1ce5defad0faa805ad4522f2f86a83bba564cb8bc937eb66965240d94f42"
+  },
+  "vibrator/firmware/effect104.bin": {
+    "bytes": 17018,
+    "sha256": "84bb1804a55b008ee4e5a5cb26296e91fa15842d20d3173e9af0c58ec6a1e8ce"
+  },
+  "vibrator/firmware/effect105.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect106.bin": {
+    "bytes": 6486,
+    "sha256": "12c5e7f1c0014a7d46ece2d35d5b5b5f25f9dd0321d909afd7119df85baf047d"
+  },
+  "vibrator/firmware/effect107.bin": {
+    "bytes": 75338,
+    "sha256": "9a1126e646a80592c8220435ec36d5e68d2be46cd02db86cbacd4d021dfaafe4"
+  },
+  "vibrator/firmware/effect108.bin": {
+    "bytes": 11818,
+    "sha256": "9d8c54b0a6ee4f2ab7567cd609da872357eec8fb2177bf55e13c154c183ff2f4"
+  },
+  "vibrator/firmware/effect109.bin": {
+    "bytes": 13406,
+    "sha256": "e693e97c955a3989a37d9843f7e5b54a287b4fec266e46dee919c19543e352c7"
+  },
+  "vibrator/firmware/effect11.bin": {
+    "bytes": 1786,
+    "sha256": "bb499bfcc02538b869519c803d37cf478a24c6f5d42481ed768567a89f0f317f"
+  },
+  "vibrator/firmware/effect110.bin": {
+    "bytes": 39670,
+    "sha256": "3474d13e43f0e8be5572393079ce3a04bbfc2b58e53c5cd6e7e162f440904e7a"
+  },
+  "vibrator/firmware/effect111.bin": {
+    "bytes": 9286,
+    "sha256": "e01c3e50b0d9b3f3bdf804feddab4285037ed2e0f2bc81df5fafa04ede905c8e"
+  },
+  "vibrator/firmware/effect112.bin": {
+    "bytes": 3710,
+    "sha256": "bcb02df29f7a15295856fae74a640bec6db8598a32311bfc2df1ad4ba99ae9de"
+  },
+  "vibrator/firmware/effect113.bin": {
+    "bytes": 44286,
+    "sha256": "0f5f233a1a310c68988b8de5f4f1aeb11cfb8eaf3267e6b641b836f4141ce1ea"
+  },
+  "vibrator/firmware/effect114.bin": {
+    "bytes": 15790,
+    "sha256": "ab86a3733cdeea8d07dac1cef49f4b84b05bd9fb56a23c5f6ddd47312fe3a5aa"
+  },
+  "vibrator/firmware/effect115.bin": {
+    "bytes": 14510,
+    "sha256": "22157828cab1cdf3b95b78ba3a10e1e081587e0ba6ce9b108f2bb574263a62f9"
+  },
+  "vibrator/firmware/effect116.bin": {
+    "bytes": 28238,
+    "sha256": "0841665ebc3242c73986fd759d68257eb45b16c0e6bade69e2a982691c5c5c9a"
+  },
+  "vibrator/firmware/effect117.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect118.bin": {
+    "bytes": 6074,
+    "sha256": "6e5289e84beb74f5cf80fdc976a69267cb176cb181359c3221cc39eea95140fd"
+  },
+  "vibrator/firmware/effect119.bin": {
+    "bytes": 392414,
+    "sha256": "98f330e04f3e1a681c6b3898c5746a6c7769ce4b1e9ca42a7c24b4b87df4b3e8"
+  },
+  "vibrator/firmware/effect12.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect120.bin": {
+    "bytes": 92594,
+    "sha256": "146eb7530e52ed6f9d478cd8a6616fd0c1be6b01c48bc69a629f789ac945f93e"
+  },
+  "vibrator/firmware/effect121.bin": {
+    "bytes": 89326,
+    "sha256": "59179172bca5f29cf0949cd1a34514c92612a2651384e39c74d050fdfc972d6d"
+  },
+  "vibrator/firmware/effect122.bin": {
+    "bytes": 29522,
+    "sha256": "f9b4e6ebc9fdde969d30f4f6c6bc5ff4f2e64c407a153ff3fe284abc6f74b3f6"
+  },
+  "vibrator/firmware/effect123.bin": {
+    "bytes": 344090,
+    "sha256": "3fd1e1799016c41fcc58a323b1a5813af1834ef5a3a2b494adf4f5f06955fe89"
+  },
+  "vibrator/firmware/effect124.bin": {
+    "bytes": 440010,
+    "sha256": "5bc52587bc9851c51013d069061c266b91fd5d7ed0f433c07d2909ec77a98915"
+  },
+  "vibrator/firmware/effect125.bin": {
+    "bytes": 411722,
+    "sha256": "68d76ccd103303956cf2cbab41bfff1df5e162fec7caccc2bab01e2b1127fb4d"
+  },
+  "vibrator/firmware/effect126.bin": {
+    "bytes": 9578,
+    "sha256": "4c6c02d7c47f9994bef932253eb5a966d3f288dbc2ec275287df78cfc07e7271"
+  },
+  "vibrator/firmware/effect127.bin": {
+    "bytes": 6722,
+    "sha256": "4a6f372e7699d551fff1356efc9b262ccfdab3ca338b4af82ef69f92b3dbfb24"
+  },
+  "vibrator/firmware/effect128.bin": {
+    "bytes": 158994,
+    "sha256": "be6bf6c48ef87f2f9edfdeb15161459aff52171b63afb795456d5a4bd4c999cd"
+  },
+  "vibrator/firmware/effect129.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect13.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect130.bin": {
+    "bytes": 8574,
+    "sha256": "7b13542c119861d02e47855ff17aa6714666843fd76b346fef26f2c737b92fdc"
+  },
+  "vibrator/firmware/effect131.bin": {
+    "bytes": 3470,
+    "sha256": "e6ad1c051d655665c26109c764b197517f656f33576c9b27acb5deee11f6c472"
+  },
+  "vibrator/firmware/effect132.bin": {
+    "bytes": 7338,
+    "sha256": "553d1e8aac6beb3fd9af2269998c24a20b542902697556d89140f168ab794f27"
+  },
+  "vibrator/firmware/effect133.bin": {
+    "bytes": 5394,
+    "sha256": "f421bcbc2490636657ee786d7121b8c41ed67577561f39fd6fbe5b6a18fe7e68"
+  },
+  "vibrator/firmware/effect134.bin": {
+    "bytes": 4850,
+    "sha256": "004e221ec86cba8a52d8eb3d4ad6626205849ee3737aa6456ea200d41d5781ff"
+  },
+  "vibrator/firmware/effect135.bin": {
+    "bytes": 65366,
+    "sha256": "608cd847edcc5c496e2c3ec9fd865da81e92fd67636fca18ee0220ec81012995"
+  },
+  "vibrator/firmware/effect136.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect137.bin": {
+    "bytes": 3406,
+    "sha256": "2b41e391165a994b11bbf417a868f80f7fdd5c4d3fbf88dba751397cdd52f1d0"
+  },
+  "vibrator/firmware/effect138.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect139.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect14.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect140.bin": {
+    "bytes": 7906,
+    "sha256": "13c336e9b2c8f062f3faacf322b39624cf0616b066998ec2df2fae50a9decea5"
+  },
+  "vibrator/firmware/effect141.bin": {
+    "bytes": 12330,
+    "sha256": "25980353e2616cda17d696cc90af69b8d8484c591d0b024243c1d159647b0669"
+  },
+  "vibrator/firmware/effect142.bin": {
+    "bytes": 20654,
+    "sha256": "5f72add09dc189fc5ac499c4885c819402f040b05cedbfd189b955cd52ac8114"
+  },
+  "vibrator/firmware/effect143.bin": {
+    "bytes": 8306,
+    "sha256": "d460a11a02e96af0baabed8f2d2e8b6cd1f7972ddf128b6e42a29c32a4e96909"
+  },
+  "vibrator/firmware/effect144.bin": {
+    "bytes": 12234,
+    "sha256": "cd78928c502b9ab96931a11f940bdb8ec9948316b53dc16455de904d271fc898"
+  },
+  "vibrator/firmware/effect145.bin": {
+    "bytes": 20566,
+    "sha256": "4f51bf85ccb07ad8fade6487b6aeaeaddec4d887429057a4732dfbdc09b9147c"
+  },
+  "vibrator/firmware/effect146.bin": {
+    "bytes": 21738,
+    "sha256": "b8fd2c7da0b852d82d4ed6ca14674587bc74fb261c28ee0d2041dad2c4937a0c"
+  },
+  "vibrator/firmware/effect147.bin": {
+    "bytes": 51190,
+    "sha256": "ea2a3b53258f5696385da9afb45c37944fb4a5ec5ee89e4044e7ad0725788385"
+  },
+  "vibrator/firmware/effect148.bin": {
+    "bytes": 29918,
+    "sha256": "24238030b41399971fdbeb7c5b08c51e71f1dcbb0fa0fc81bfbbbdc0417b8852"
+  },
+  "vibrator/firmware/effect149.bin": {
+    "bytes": 8570,
+    "sha256": "f888d9932683e1920cba1adeda3878998c688e9f20f0d84a47aacb829b511158"
+  },
+  "vibrator/firmware/effect15.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect150.bin": {
+    "bytes": 28638,
+    "sha256": "ebc74d51561110871b107eebcab105b1001bf731beb3c117e83f5ccf4ebd1e11"
+  },
+  "vibrator/firmware/effect151.bin": {
+    "bytes": 106402,
+    "sha256": "d4e8cb602e318cf569622ecf76f5d03129bdc83d98cd705f25a25ebdce57e678"
+  },
+  "vibrator/firmware/effect152.bin": {
+    "bytes": 65850,
+    "sha256": "1cd52e1029215227ac342bfe5f1e6ed0f44f2ea10eccd4f88b14d480ba35fcfd"
+  },
+  "vibrator/firmware/effect153.bin": {
+    "bytes": 37862,
+    "sha256": "605ae5f1417bc519487f5e1548a2b2f7949e150cba0389ebe8c8fc989596b1ce"
+  },
+  "vibrator/firmware/effect154.bin": {
+    "bytes": 1008112,
+    "sha256": "5a47c347ae1ac311ad56e4d17571485fa5435233f25aec3a1d0b5bbfd9c87f98"
+  },
+  "vibrator/firmware/effect155.bin": {
+    "bytes": 541828,
+    "sha256": "d4935c2c0028dad02d8721764cf5d72bd9e13d806b14396a5be71c74916c888f"
+  },
+  "vibrator/firmware/effect156.bin": {
+    "bytes": 643928,
+    "sha256": "6ff888397fb9a013cc095be9ce903898f05763d1ecd5bc7a98b602c843f795ca"
+  },
+  "vibrator/firmware/effect157.bin": {
+    "bytes": 49690,
+    "sha256": "e2b610869ff25963fb9507db4a687c57d12ef67190f7399809c1dea1f803c394"
+  },
+  "vibrator/firmware/effect158.bin": {
+    "bytes": 59514,
+    "sha256": "cb5401cd1bf262b132d71dbc60b718a655c8217210edf6a71e2862e92f83ca4e"
+  },
+  "vibrator/firmware/effect159.bin": {
+    "bytes": 56014,
+    "sha256": "bda9a4e5445f0afa17ab118ff5da7c9b4e61d0239e1e9b14008d2d8506d476bf"
+  },
+  "vibrator/firmware/effect16.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect160.bin": {
+    "bytes": 68474,
+    "sha256": "bfc41f67a2767bdd709b8166a8832b3e35d595cf9a518d21a0ff29c4b07752ed"
+  },
+  "vibrator/firmware/effect161.bin": {
+    "bytes": 221170,
+    "sha256": "458858df42f89dd122a812acbd87835ee43608dd137245c32c918c527e8e38e3"
+  },
+  "vibrator/firmware/effect162.bin": {
+    "bytes": 2938,
+    "sha256": "c5506fc1c8229ff8fdea99aa82f81363753b24820f5c88893b7e3d7ae7866aaf"
+  },
+  "vibrator/firmware/effect163.bin": {
+    "bytes": 2234,
+    "sha256": "c762b7fbe359eab281ce90864585dd3c9013754fbce8b69cf46619a741e9945b"
+  },
+  "vibrator/firmware/effect164.bin": {
+    "bytes": 16354,
+    "sha256": "90d34056e77717338343ac854ada6b8902b212fcf24b20cea97d12a6bc106b76"
+  },
+  "vibrator/firmware/effect165.bin": {
+    "bytes": 11246,
+    "sha256": "be0d1873eac84bbce11968ac5c823e99fc9af2dc3251c49e8583cd9f12c48693"
+  },
+  "vibrator/firmware/effect166.bin": {
+    "bytes": 1374,
+    "sha256": "15e67a8eeb32bdbbf5fba8579ad833770f2234b6e5cf193a8df7a05b2d449473"
+  },
+  "vibrator/firmware/effect167.bin": {
+    "bytes": 13190,
+    "sha256": "af12547e7ff840a9d4d6dd3dedc0a3ca216efbbe5a82a7365f3993195a48fc73"
+  },
+  "vibrator/firmware/effect168.bin": {
+    "bytes": 2938,
+    "sha256": "0ce3d64c60a08ad9f2e968c40f59cf5435ade13519efe8fa0a5149b769992c92"
+  },
+  "vibrator/firmware/effect169.bin": {
+    "bytes": 6170,
+    "sha256": "c766afa274d366a0eca0548272f25715a4dced6331ced0ab2a414d00e3e4f434"
+  },
+  "vibrator/firmware/effect17.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect170.bin": {
+    "bytes": 18854,
+    "sha256": "aee425dcd7935af026abd7a63c5d9c0ded44721fb403060cbb2648612f88f601"
+  },
+  "vibrator/firmware/effect171.bin": {
+    "bytes": 42654,
+    "sha256": "58c0374a3cd98c120ec11c17addf33f0917238d3436165be3abafb63ead962c7"
+  },
+  "vibrator/firmware/effect172.bin": {
+    "bytes": 20482,
+    "sha256": "3ae5d70e5fb78e21f2df3fa8afacbeeb85dcd9a2a703f7c031a1e614021c8b64"
+  },
+  "vibrator/firmware/effect173.bin": {
+    "bytes": 9522,
+    "sha256": "4a41b01cc7ccdc2b3b88a59c446e7d1c0a1f43c3a095dc260a882fb20336a307"
+  },
+  "vibrator/firmware/effect174.bin": {
+    "bytes": 13326,
+    "sha256": "a1e0e51cc2dcaf843fc992f73648dd04d822424f28c292c2c1228a9c26fcb0b2"
+  },
+  "vibrator/firmware/effect175.bin": {
+    "bytes": 14118,
+    "sha256": "0c3d5926ae3007daa6e32d9f16bdc6369f7e3cbb3f301663ef5c5120b3113f49"
+  },
+  "vibrator/firmware/effect176.bin": {
+    "bytes": 25946,
+    "sha256": "749d5f1d669f830d3fcb6ed40f942b3a80a81256d4080fe5d4d14beffc0b1741"
+  },
+  "vibrator/firmware/effect177.bin": {
+    "bytes": 85930,
+    "sha256": "bad64e87e09b9d81ec17a71f1aa7b9a6e3f0ed93f06835819aa5acd8bb839c31"
+  },
+  "vibrator/firmware/effect178.bin": {
+    "bytes": 1170,
+    "sha256": "11de2f166d542bded31f9e4dbc786070be6d77f9caa84a6787ba5d72a19b028c"
+  },
+  "vibrator/firmware/effect179.bin": {
+    "bytes": 31686,
+    "sha256": "ff4130941883826932c9e6059ec5caa1a91d3c82a08fc1a578427ba11a76181e"
+  },
+  "vibrator/firmware/effect18.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect180.bin": {
+    "bytes": 14118,
+    "sha256": "0c3d5926ae3007daa6e32d9f16bdc6369f7e3cbb3f301663ef5c5120b3113f49"
+  },
+  "vibrator/firmware/effect181.bin": {
+    "bytes": 1246,
+    "sha256": "2d5f414f38608cb063864ee56a5a6a7e08793ae93e400b7b619847f7a2fcd494"
+  },
+  "vibrator/firmware/effect182.bin": {
+    "bytes": 15934,
+    "sha256": "673e07577acd6693aaeabac6f361d2cbf382714b853f65110840a300dfe1103a"
+  },
+  "vibrator/firmware/effect183.bin": {
+    "bytes": 1150,
+    "sha256": "3848666f57ccf730bba66c34a3b2afad3b5e9b1c2e2db37d53706d3e892d9cb8"
+  },
+  "vibrator/firmware/effect184.bin": {
+    "bytes": 29738,
+    "sha256": "6cef79192bdc9da21df9cafb89d94f260ce47a64db9f5509860d7f4cde1c6922"
+  },
+  "vibrator/firmware/effect185.bin": {
+    "bytes": 16086,
+    "sha256": "b873d0f1c54068b6971d7cca1c3340b4354b9d6de8bce12dcf0dc349fbc882a2"
+  },
+  "vibrator/firmware/effect186.bin": {
+    "bytes": 21694,
+    "sha256": "d2cad45e2e052e2302f4d64547514608a451db087d7020e0d735dbb22d8fab6e"
+  },
+  "vibrator/firmware/effect187.bin": {
+    "bytes": 8314,
+    "sha256": "b6ec3ebacbfc4b268332d7d13a9e72835d51e93e70e2e9aa141c81897f53a9f2"
+  },
+  "vibrator/firmware/effect188.bin": {
+    "bytes": 2406,
+    "sha256": "5a2ad5734f7e209258d61397e2fc1be5453d88d4732cb70ae1cfb4d08dc57e4b"
+  },
+  "vibrator/firmware/effect189.bin": {
+    "bytes": 9158,
+    "sha256": "266acf6bd473e1998b15fb53f727d41e24dc2db4784e738b524a47000f1ac923"
+  },
+  "vibrator/firmware/effect19.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect190.bin": {
+    "bytes": 20446,
+    "sha256": "4baf4ef402e1a5d6e0e18fe0c7a61b22ddd46c851853d7e53238201d96fc7d7a"
+  },
+  "vibrator/firmware/effect191.bin": {
+    "bytes": 48958,
+    "sha256": "f7c4aec0cf4d44212e55ee2cc3b37d1bb0cb5124753870461b4ebc2a708f812e"
+  },
+  "vibrator/firmware/effect192.bin": {
+    "bytes": 927542,
+    "sha256": "e1ff859aecfe34cd84a030782c633715bab7f875c820ca233929dcd2bd580681"
+  },
+  "vibrator/firmware/effect193.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect194.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect195.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect196.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect197.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect198.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect199.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect2.bin": {
+    "bytes": 1988,
+    "sha256": "eb6e35bd76afa31dd7d9b2599b7480930c8d472a4dbaad5aa4a58fbb86ed24c3"
+  },
+  "vibrator/firmware/effect20.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect200.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect201.bin": {
+    "bytes": 1336,
+    "sha256": "c6a675dc3224f04f843f7b70974473f100bcb52e5bd4bf896feff4f4c6972c15"
+  },
+  "vibrator/firmware/effect202.bin": {
+    "bytes": 1356,
+    "sha256": "95926b085f8f2bfea013dd41188b9ce72a0a1faae161baa1b2b8a0fd43da6ccc"
+  },
+  "vibrator/firmware/effect203.bin": {
+    "bytes": 1968,
+    "sha256": "48b1807ca13d5f33fc80f190a8a99fab03ebb414fbb401ec6fdcf0f31ac6caf7"
+  },
+  "vibrator/firmware/effect204.bin": {
+    "bytes": 1766,
+    "sha256": "049de0310ecfe9c652354fb395a73c3892a7b6ea51cb6cbdd3ab6072917d350c"
+  },
+  "vibrator/firmware/effect205.bin": {
+    "bytes": 41152,
+    "sha256": "79a86828b57205eeab9a7e0095abc9a3052b2c989b85fe8d517691e3fbafbc5b"
+  },
+  "vibrator/firmware/effect206.bin": {
+    "bytes": 9564,
+    "sha256": "810db2e7b4628cb3a40ad1b6e798e8e525a72a8e56db5c79205b93faa6861c72"
+  },
+  "vibrator/firmware/effect207.bin": {
+    "bytes": 8890,
+    "sha256": "3ea294ae8a570ad0fda66f6e1b599ebe1edcdb4880d4ae262160012ac7ec8b97"
+  },
+  "vibrator/firmware/effect208.bin": {
+    "bytes": 24660,
+    "sha256": "c45aac6a5b7ac72499f58eb323afd6366ce1ebf96041db2cad5020afdeabf8e5"
+  },
+  "vibrator/firmware/effect209.bin": {
+    "bytes": 5660,
+    "sha256": "7cbbe3bf1f1b05bcfffeafdc0bab775a0f21e26c3c4d3726fed8bb4b6f9ed790"
+  },
+  "vibrator/firmware/effect21.bin": {
+    "bytes": 1988,
+    "sha256": "eb6e35bd76afa31dd7d9b2599b7480930c8d472a4dbaad5aa4a58fbb86ed24c3"
+  },
+  "vibrator/firmware/effect210.bin": {
+    "bytes": 1472,
+    "sha256": "925c4eaa9fe209e4130b1611aeee92911c96e20cbe5c91c544a41230cf2abd82"
+  },
+  "vibrator/firmware/effect211.bin": {
+    "bytes": 22116,
+    "sha256": "bf4fcefcbb29c92ce0e940c5fc9a50913b97499b0f8cd1ff7338aabbfad3d0ee"
+  },
+  "vibrator/firmware/effect212.bin": {
+    "bytes": 22182,
+    "sha256": "2d9a08ba1cc8f29b79a4dd9c0e018f8f541875f996d7e64bdb32d9e2e07d802c"
+  },
+  "vibrator/firmware/effect213.bin": {
+    "bytes": 22282,
+    "sha256": "1f7d611ceff7e8171ff770c75036f6fd03ff7c581d79769a890bd60cb2a3a147"
+  },
+  "vibrator/firmware/effect214.bin": {
+    "bytes": 22816,
+    "sha256": "6713a0f34dac59289855ee947b03dc33ed6dfa86da15de3d131073002ae67d25"
+  },
+  "vibrator/firmware/effect215.bin": {
+    "bytes": 223660,
+    "sha256": "6a22500d00fbbc90c56ee3cdef38da0c6e0788b2e1cc8cac7e70674a67c180d2"
+  },
+  "vibrator/firmware/effect216.bin": {
+    "bytes": 22128,
+    "sha256": "92b44988a5b5dea501a1db126934ae1085c825b01896b49e3c7ecb8ef15f21e8"
+  },
+  "vibrator/firmware/effect217.bin": {
+    "bytes": 1202,
+    "sha256": "6350dff6d76fa085a12a415383623a8074e5248044ceea08804544ab8906bd14"
+  },
+  "vibrator/firmware/effect218.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect219.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect22.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect220.bin": {
+    "bytes": 1372,
+    "sha256": "31d2a729c149aa4257f7a46b98a20f0c3cf67955a54bb33ea67533dd38cbd944"
+  },
+  "vibrator/firmware/effect221.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect222.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect223.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect224.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect225.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect226.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect227.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect228.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect229.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect23.bin": {
+    "bytes": 951252,
+    "sha256": "9426ce26fe4492053b811b1643b001269a3ce1ad3842cab7b4747dc5db2f45e6"
+  },
+  "vibrator/firmware/effect230.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect231.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect232.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect233.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect234.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect235.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect236.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect237.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect238.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect239.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect24.bin": {
+    "bytes": 952180,
+    "sha256": "feb51f3061880d73e72a13a81498191e71f808948ee04d6bf81c7d999732a28f"
+  },
+  "vibrator/firmware/effect240.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect241.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect242.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect243.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect244.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect245.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect246.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect247.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect248.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect249.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect25.bin": {
+    "bytes": 931770,
+    "sha256": "e6d94b5020398acf7ae8be16d506383dea689a5fccd08ab863ebcd9577fb80ff"
+  },
+  "vibrator/firmware/effect250.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect251.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect252.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect253.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect254.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect255.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect256.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect257.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect258.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect259.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect26.bin": {
+    "bytes": 915052,
+    "sha256": "80a7f6a1b6626f1dca6aa01218b8bda1b6e5e10f70b99f44a4e2fbb35fe99802"
+  },
+  "vibrator/firmware/effect260.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect261.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect262.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect263.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect264.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect265.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect266.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect267.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect268.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect269.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect27.bin": {
+    "bytes": 891646,
+    "sha256": "6814b69175342d9b7a46b00c4d04530650057e604198be8368b2873776559fbd"
+  },
+  "vibrator/firmware/effect270.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect271.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect272.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect273.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect274.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect275.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect276.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect277.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect278.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect279.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect28.bin": {
+    "bytes": 1016140,
+    "sha256": "37292fb7a53bea3e42ea43303c88bd9f58dee64d8fa4679bb8b12856f52bb854"
+  },
+  "vibrator/firmware/effect280.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect281.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect282.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect283.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect284.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect285.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect286.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect287.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect288.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect289.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect29.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect290.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect291.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect292.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect293.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect294.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect295.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect296.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect297.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect298.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect299.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect3.bin": {
+    "bytes": 1422,
+    "sha256": "e58586d44e9f5c4b8731723d2eeb4e28cb761ef979f6507bce9f71fca6f323a4"
+  },
+  "vibrator/firmware/effect30.bin": {
+    "bytes": 911708,
+    "sha256": "fea9b52ebac46774f4ea7b6d96980e2f4e92e4d22917208fc85a82d579e819d4"
+  },
+  "vibrator/firmware/effect300.bin": {
+    "bytes": 419722,
+    "sha256": "b2cbda0205eca72b2008b219489cd98e762cd126639438b377e90297f93f99ec"
+  },
+  "vibrator/firmware/effect301.bin": {
+    "bytes": 2860,
+    "sha256": "71f6b5ddaa7984860526045c03478452153255824376722dbcd8de9cb95c65f9"
+  },
+  "vibrator/firmware/effect302.bin": {
+    "bytes": 10348,
+    "sha256": "7f048b1737c2b27219fb8a78d64b45ec5bd974810f9af84468a39bffaafe712c"
+  },
+  "vibrator/firmware/effect303.bin": {
+    "bytes": 466604,
+    "sha256": "338af1521a2c85373ad436532e4a901aa02858817feddf4bcde685ea66b84ab2"
+  },
+  "vibrator/firmware/effect304.bin": {
+    "bytes": 952180,
+    "sha256": "5c3db7921e1a37b52388de3e646ddfd550f29e3b4fc8b1664b3dfebd12e9c55f"
+  },
+  "vibrator/firmware/effect305.bin": {
+    "bytes": 915610,
+    "sha256": "4c5ca7bbb752f6158d744f7fd57c508ca2917c955bbdd91088299c6a22143d98"
+  },
+  "vibrator/firmware/effect306.bin": {
+    "bytes": 857094,
+    "sha256": "bc689656bac7332084a58456f08ec0377c6b3f137e18cdf28147da4e2199f7e5"
+  },
+  "vibrator/firmware/effect307.bin": {
+    "bytes": 920346,
+    "sha256": "9b9270ee5b193611d3b7210ec9d725c78cd4fe7111ef588fd6ff2b686d116dd7"
+  },
+  "vibrator/firmware/effect308.bin": {
+    "bytes": 266032,
+    "sha256": "050a872ef938f6d5cfeec2ba6225eac4c7ec5c91a221f07f1951477316de7251"
+  },
+  "vibrator/firmware/effect309.bin": {
+    "bytes": 692376,
+    "sha256": "d09ca2b406d7dd19cbe2025b60581fd559fd548d306af6c7df3cd79406f86d4a"
+  },
+  "vibrator/firmware/effect31.bin": {
+    "bytes": 863782,
+    "sha256": "69dac08aca4d5a90181abaff05b8c2a457b0f3a282fc0139916e1c03f65d30f3"
+  },
+  "vibrator/firmware/effect310.bin": {
+    "bytes": 564190,
+    "sha256": "61aef516b638de45c261183f4db6ec2ee324046a7aff642f7f3030fa214ad1e6"
+  },
+  "vibrator/firmware/effect311.bin": {
+    "bytes": 712672,
+    "sha256": "008d2774edd8a9d0eea805457e7c990dcc7560c656094c42b8d4091a5007f230"
+  },
+  "vibrator/firmware/effect312.bin": {
+    "bytes": 672234,
+    "sha256": "95d88b8e37f49762d46ec984ec69a50852d496f613af59421245e3bae3ae77d4"
+  },
+  "vibrator/firmware/effect313.bin": {
+    "bytes": 577448,
+    "sha256": "f121362db211c6ff837515515f39c28d90030ec767796d2e70f38b18e07e6fc4"
+  },
+  "vibrator/firmware/effect314.bin": {
+    "bytes": 892562,
+    "sha256": "830b1acc9b07516662047b195903aeee5f3991e48fe98e5f996e900e1930009a"
+  },
+  "vibrator/firmware/effect315.bin": {
+    "bytes": 414208,
+    "sha256": "2939706436eb4e6437921cad124c9ec94dd4eb127aff67410cbfd946a88cba2e"
+  },
+  "vibrator/firmware/effect316.bin": {
+    "bytes": 828700,
+    "sha256": "6e80de3afce90127ea7c4e4fe7e201a831ae6b579f086813eeadcb3ce2a8afb3"
+  },
+  "vibrator/firmware/effect317.bin": {
+    "bytes": 959226,
+    "sha256": "2bca1daa916242fa609cf25f6d84a7f2807698990eee2b4b8e318a55bbfd477e"
+  },
+  "vibrator/firmware/effect318.bin": {
+    "bytes": 938320,
+    "sha256": "2ee9ce5c8e5efc4206d92586ebc51a3ea4644b1cedc43accf2017d815b42474f"
+  },
+  "vibrator/firmware/effect319.bin": {
+    "bytes": 1001342,
+    "sha256": "c92ada6a835146c55db44bc1158a49d5c0322eb2535b9024d83744b0286491ac"
+  },
+  "vibrator/firmware/effect32.bin": {
+    "bytes": 952216,
+    "sha256": "e854455532433fda20c1e4356de177087bff0e652523d0c1285c836de0b956f6"
+  },
+  "vibrator/firmware/effect320.bin": {
+    "bytes": 1002362,
+    "sha256": "a345877809baa40131e216ad474130a61e4f7e5ef97a661987ab2df0a3b8f3db"
+  },
+  "vibrator/firmware/effect321.bin": {
+    "bytes": 851986,
+    "sha256": "9ee57c1506bcb5ed17053c82b8621f6d6726d91a8e585ba2b1633756a727d207"
+  },
+  "vibrator/firmware/effect322.bin": {
+    "bytes": 879140,
+    "sha256": "d30bdeac7f81bf91eac8bf71d5f95d81e7d3b66a366cf46307d0a1ae6df8c32f"
+  },
+  "vibrator/firmware/effect323.bin": {
+    "bytes": 704690,
+    "sha256": "6d489dbc1d4e52b8598c00a1e840a3c2a42f3b3fb64888f9a36f420fc5ebfce7"
+  },
+  "vibrator/firmware/effect324.bin": {
+    "bytes": 878038,
+    "sha256": "13a5fa6ebdbb870984b6778b176f9152788eb1e52d56fcac584b05ee054f42bd"
+  },
+  "vibrator/firmware/effect325.bin": {
+    "bytes": 437158,
+    "sha256": "0618b8212f2ae5eab0fa1f4fac4d9dbe2840dd3bbbddf96506d6d5e73efa0ebd"
+  },
+  "vibrator/firmware/effect326.bin": {
+    "bytes": 910316,
+    "sha256": "29fcd0d6bc7ab0c1e6c85612bd080534b6762dae76a4404f0359320f75493959"
+  },
+  "vibrator/firmware/effect327.bin": {
+    "bytes": 361442,
+    "sha256": "f3ec2eade45c38c456cebe3a90a223c1aa0efff4d111a65d3fd479f4b42fa52c"
+  },
+  "vibrator/firmware/effect328.bin": {
+    "bytes": 994572,
+    "sha256": "f018a596e3c81962d715124ee05469001f82ab6d7ec3abb84482ed67b0fa1fee"
+  },
+  "vibrator/firmware/effect329.bin": {
+    "bytes": 921792,
+    "sha256": "a60c9e7e623af34a5e0119b98a6a07fd129908af8e284845b9bcb691272c369c"
+  },
+  "vibrator/firmware/effect33.bin": {
+    "bytes": 806940,
+    "sha256": "bbafead1f899c325c59b376d390dabf65c50e3a9bff2ed2b35bfa534c4475eeb"
+  },
+  "vibrator/firmware/effect330.bin": {
+    "bytes": 1016384,
+    "sha256": "bae3f4fa6c61c8010a96f347623ec0590f3ba4acc513a0a67c68851e8870bb92"
+  },
+  "vibrator/firmware/effect331.bin": {
+    "bytes": 172502,
+    "sha256": "df7f823e9709eb18b166a7fbab9aaf8df509799c455cacb0eff3d4bdee32b79e"
+  },
+  "vibrator/firmware/effect332.bin": {
+    "bytes": 880500,
+    "sha256": "08695517eb65bb99ed81f2d4ea7d28585fbbc3dcd5ac9ef3110e03a81cc0afe2"
+  },
+  "vibrator/firmware/effect333.bin": {
+    "bytes": 916166,
+    "sha256": "11bbb33a815f8b736c9a5791097b47b675087db4ac8f116253614857966db89f"
+  },
+  "vibrator/firmware/effect334.bin": {
+    "bytes": 329456,
+    "sha256": "16aaa88a0930ac7b0d8dc46dc8e074b4b177fb2b90b0bacf736b7d1b97f38553"
+  },
+  "vibrator/firmware/effect335.bin": {
+    "bytes": 902792,
+    "sha256": "95913e9979c573ffe8c8f386e879190eac6ce4a5f600a88200aeece1a8171fc5"
+  },
+  "vibrator/firmware/effect336.bin": {
+    "bytes": 490784,
+    "sha256": "8966c236376db520c53cffc8388f05ac7d6e5b350ea184b2936ec30429460ed7"
+  },
+  "vibrator/firmware/effect337.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect338.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect339.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect34.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect340.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect341.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect342.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect343.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect344.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect345.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect346.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect347.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect348.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect349.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect35.bin": {
+    "bytes": 835918,
+    "sha256": "31fe4eed124ac461f9dd612916d9ad6d6effc0baca70c500df16867519136500"
+  },
+  "vibrator/firmware/effect350.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect351.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect352.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect353.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect354.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect355.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect356.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect357.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect358.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect359.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect36.bin": {
+    "bytes": 754472,
+    "sha256": "49bc4c6d0f8f09e68e0e199508f20ae8d9dfa263556ce4ccce735bacd9d5746a"
+  },
+  "vibrator/firmware/effect360.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect361.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect362.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect363.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect364.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect365.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect366.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect367.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect368.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect369.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect37.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect370.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect371.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect372.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect373.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect374.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect375.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect376.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect377.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect378.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect379.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect38.bin": {
+    "bytes": 794680,
+    "sha256": "97383528602dfb8367ee1579b0849144ccc393bb7b03b9fe0c80764bad7fabba"
+  },
+  "vibrator/firmware/effect380.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect381.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect382.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect383.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect384.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect385.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect386.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect387.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect388.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect389.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect39.bin": {
+    "bytes": 945146,
+    "sha256": "4eef7920ecd188ab54c53b93794f96679adf52887c1c356de88f8fca9ee35adf"
+  },
+  "vibrator/firmware/effect390.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect391.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect3922.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect393.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect394.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect395.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect396.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect397.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect398.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect399.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect4.bin": {
+    "bytes": 1372,
+    "sha256": "120841d370bc19a608d817c635874b928f04ba79cffb7889fc17c5f89ab61796"
+  },
+  "vibrator/firmware/effect40.bin": {
+    "bytes": 955176,
+    "sha256": "0c77d48aa92f1ac342e4b47e9e939b416353a2572dbedc268a13c4b264ea6f4d"
+  },
+  "vibrator/firmware/effect400.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect401.bin": {
+    "bytes": 15782,
+    "sha256": "631fdb18bd3a24e0cff148839ba3e4bef8aaf9dc38bbc7d44d6e182fdc4c16d0"
+  },
+  "vibrator/firmware/effect402.bin": {
+    "bytes": 15882,
+    "sha256": "4b52dc7123d3903862c436788ab62c95309406ec1e2ef6778547f1a5a03ce648"
+  },
+  "vibrator/firmware/effect403.bin": {
+    "bytes": 24354,
+    "sha256": "6e8e392f8cdd269c28579415ce9b71c34332b3f7680b686381c46501d99a7ed7"
+  },
+  "vibrator/firmware/effect404.bin": {
+    "bytes": 10834,
+    "sha256": "39aba0da7e787271acaa671648dc4624c1a690009503694f952660389d770b27"
+  },
+  "vibrator/firmware/effect405.bin": {
+    "bytes": 2162,
+    "sha256": "3fe0b2babc681187309188c47d2553e88816b33d4124cb87f062d9050c69bd90"
+  },
+  "vibrator/firmware/effect406.bin": {
+    "bytes": 1354,
+    "sha256": "e3b2d6f919b5738e0496de43cc5cf531d71796ec4d10418c19a3e3434acaf62f"
+  },
+  "vibrator/firmware/effect407.bin": {
+    "bytes": 28738,
+    "sha256": "8148d86ebc3a9862e21ec8dc24865b16440ea2c0522329248caa3ede00bf1385"
+  },
+  "vibrator/firmware/effect408.bin": {
+    "bytes": 2478,
+    "sha256": "ec8e05c39bb5d525f90facb10e34616f5ba47610f828709a7b6e0594007c9859"
+  },
+  "vibrator/firmware/effect409.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect41.bin": {
+    "bytes": 991486,
+    "sha256": "a438b4f2717e89bc4997d33afc34752ee821609be9db57d8ebb71efe1f0daea4"
+  },
+  "vibrator/firmware/effect410.bin": {
+    "bytes": 2042,
+    "sha256": "2843a7d4c885d02f5419dc7d93f8ff563a8551b0ced8e3b96813f2925405e375"
+  },
+  "vibrator/firmware/effect411.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect412.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect413.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect414.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect415.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect416.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect417.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect418.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect419.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect42.bin": {
+    "bytes": 968384,
+    "sha256": "c33e1372dc68a99c5352036cbcf4b6b69cd20d7b71bb43b96e81ec25c9ab7c71"
+  },
+  "vibrator/firmware/effect420.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect421.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect422.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect423.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect424.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect425.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect426.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect427.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect428.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect429.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect43.bin": {
+    "bytes": 992924,
+    "sha256": "28a38b45fae1d8282aacd02479a4d99215be9b4541d0dec3ccf1dcf11ff08798"
+  },
+  "vibrator/firmware/effect430.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect431.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect432.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect433.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect434.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect435.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect436.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect437.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect438.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect439.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect44.bin": {
+    "bytes": 819200,
+    "sha256": "ec445959a9c9a7655bcf8026e223ccedc34db5078c97b9556d3ab79a21d77b11"
+  },
+  "vibrator/firmware/effect440.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect441.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect442.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect443.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect444.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect445.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect446.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect447.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect448.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect449.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect45.bin": {
+    "bytes": 930320,
+    "sha256": "4385800ae86d36d2f0584090627b0b97f580382bb30f8f1e4dbf1d26ab2f7c4c"
+  },
+  "vibrator/firmware/effect450.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect451.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect452.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect453.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect454.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect455.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect456.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect457.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect458.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect459.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect46.bin": {
+    "bytes": 165078,
+    "sha256": "753df5a0d3b33204bf68c22d1d132e64c999a641df2185ca1f136f183fc0ccc0"
+  },
+  "vibrator/firmware/effect460.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect461.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect462.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect463.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect464.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect465.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect466.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect467.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect468.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect469.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect47.bin": {
+    "bytes": 910226,
+    "sha256": "debd53494e7359cc84a6decb66581a215e529a2f62b2c26a1bec810b8b21bb99"
+  },
+  "vibrator/firmware/effect470.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect471.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect472.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect473.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect474.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect475.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect476.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect477.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect478.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect479.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect48.bin": {
+    "bytes": 925082,
+    "sha256": "860b2264be3eebfaa331d7dda184a530002ab48d0d4774bb56b7cc1b740d0132"
+  },
+  "vibrator/firmware/effect480.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect481.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect482.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect483.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect484.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect485.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect486.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect487.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect488.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect489.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect49.bin": {
+    "bytes": 928426,
+    "sha256": "180c2071f94f79919415ebd61b59b6a7d241ec4adeeaa4e30d91ccc756dad481"
+  },
+  "vibrator/firmware/effect490.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect491.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect492.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect493.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect494.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect495.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect496.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect497.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect498.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect499.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect5.bin": {
+    "bytes": 1294,
+    "sha256": "f361ee96472b9e758a27c39824b55a958edfeb4490d76e8811dc8c495a51ee73"
+  },
+  "vibrator/firmware/effect50.bin": {
+    "bytes": 95390,
+    "sha256": "4f69e89bb24a551d883c5201af3da18768e0ed3202cf91206b71d919f5da8374"
+  },
+  "vibrator/firmware/effect500.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect501.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect502.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect503.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect504.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect505.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect506.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect507.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect508.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect509.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect51.bin": {
+    "bytes": 111402,
+    "sha256": "a4fd0a59c120044a02bcfd394e190fb7b0551df8148eac2c7598d212c6e24310"
+  },
+  "vibrator/firmware/effect510.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect511.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect512.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect513.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect514.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect515.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect516.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect517.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect518.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect519.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect52.bin": {
+    "bytes": 201178,
+    "sha256": "4e593375e3b9dcf4226458ae5b81ba488968b8f82ebef4f401fc7817c8e004a6"
+  },
+  "vibrator/firmware/effect520.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect521.bin": {
+    "bytes": 912544,
+    "sha256": "19a6aca66227a4ca77b6a10fd32283b608b816f447a78cfbb13534bf8ad81cd0"
+  },
+  "vibrator/firmware/effect53.bin": {
+    "bytes": 83874,
+    "sha256": "a4171c7745584468026863d6e41558169066c9c4130d23ff919ff8afbb722200"
+  },
+  "vibrator/firmware/effect54.bin": {
+    "bytes": 154110,
+    "sha256": "6603cf0b645441e5c5b2f84ad1144a1e11c800fa0b34450d553e80e733b254b2"
+  },
+  "vibrator/firmware/effect55.bin": {
+    "bytes": 22106,
+    "sha256": "4dfcb6418bd958255b10783f6758e25e3b98bb535b1f9a868d41f345ae80a6b2"
+  },
+  "vibrator/firmware/effect56.bin": {
+    "bytes": 72118,
+    "sha256": "cd644d08acf57c59c27e1e0b80637e24f9b2369f9db454894651151f33c437ec"
+  },
+  "vibrator/firmware/effect57.bin": {
+    "bytes": 20602,
+    "sha256": "5c210f90498bb56f85cf2f7d6d44d5599aa0618d28e1cdbb02e3ab396f967e8c"
+  },
+  "vibrator/firmware/effect58.bin": {
+    "bytes": 120926,
+    "sha256": "ad58eb9f3b8fbd9353a8a497acdf89da2bb0fc467b4023a8e96f8fe047e1d729"
+  },
+  "vibrator/firmware/effect59.bin": {
+    "bytes": 160094,
+    "sha256": "91801bfcf9bddd230710edd4c4e7f3afe7168551b8f9c906846749127dd45cbc"
+  },
+  "vibrator/firmware/effect6.bin": {
+    "bytes": 1334,
+    "sha256": "76cf834710d4ec26323e4342f0c100a0491ac1c021d3f490669bf6c571bbd9fd"
+  },
+  "vibrator/firmware/effect60.bin": {
+    "bytes": 39642,
+    "sha256": "98895367dac46d8a8746af2f64759ae793ca22eea30ac0ee0e79b686b37aa4be"
+  },
+  "vibrator/firmware/effect61.bin": {
+    "bytes": 123478,
+    "sha256": "d1f8c4742d7f9041e493ebd6fd60254daaaba43110f3f1193a09b3c82bb8fee9"
+  },
+  "vibrator/firmware/effect62.bin": {
+    "bytes": 492078,
+    "sha256": "33d9f285545ab150baaebc90ce852a4e293cdb8f36b761820b27e3a487930f41"
+  },
+  "vibrator/firmware/effect63.bin": {
+    "bytes": 185294,
+    "sha256": "1cff42f69c55fbee8feb1a53a0fe14510100767f6d6aa09ff4da6d346eaef47b"
+  },
+  "vibrator/firmware/effect64.bin": {
+    "bytes": 60422,
+    "sha256": "37bb1333b85f1d007dd079a05dec846cf7e2f0f776ad2126f7980e8283ee6f5f"
+  },
+  "vibrator/firmware/effect65.bin": {
+    "bytes": 37150,
+    "sha256": "737cb683fa1feed302047cdad8497f1e0b4fc06729f78cfb4ee582632943c25d"
+  },
+  "vibrator/firmware/effect66.bin": {
+    "bytes": 37214,
+    "sha256": "49c4d05a94e0b1d875f9c7f7254086040118171cb1baaafdb4a22aa245195a8b"
+  },
+  "vibrator/firmware/effect67.bin": {
+    "bytes": 39566,
+    "sha256": "b74cbfb2f337f431c06c3d1d6b0443663e141ffab02988e8963244e189fd1814"
+  },
+  "vibrator/firmware/effect68.bin": {
+    "bytes": 91938,
+    "sha256": "f7e72d5b2e73e33606ebffce8838afba4063bb5b3caa8fd4ac7ec915c652f44a"
+  },
+  "vibrator/firmware/effect69.bin": {
+    "bytes": 75238,
+    "sha256": "f79d80a8afa3393d2f31cd862ec5a880cca3aec20dd0df76a379da5103942fd0"
+  },
+  "vibrator/firmware/effect7.bin": {
+    "bytes": 1144,
+    "sha256": "a6569fde28f8919cb998d50a047056fea1a7ded5d77633ea3b3e546026115c4a"
+  },
+  "vibrator/firmware/effect70.bin": {
+    "bytes": 97386,
+    "sha256": "7bc952517385e7f453e1415a0f072e438008883b76bb595a372142f1c263eee8"
+  },
+  "vibrator/firmware/effect71.bin": {
+    "bytes": 85350,
+    "sha256": "5364e672bb4dcb4f0172ddb431ea80eb94cf8b71819a26d74f857cc3c8097aad"
+  },
+  "vibrator/firmware/effect72.bin": {
+    "bytes": 19938,
+    "sha256": "4c22d671c05254179e7436facbe234f4a6427b798ffcf98a4416bf28634b112e"
+  },
+  "vibrator/firmware/effect73.bin": {
+    "bytes": 64838,
+    "sha256": "78fccd278ac379a7b61b6306ccd4746737dbcf8b501aef154cf21711c120cd0a"
+  },
+  "vibrator/firmware/effect74.bin": {
+    "bytes": 65182,
+    "sha256": "6fa3f717be02af6f35d938c0d314496dcdde8e762a301ecf1c685a38975872d6"
+  },
+  "vibrator/firmware/effect75.bin": {
+    "bytes": 81518,
+    "sha256": "b651248002aabdcbbf387c22bee70cade1d6b72696f9bbe070e6cd83d8f1cf09"
+  },
+  "vibrator/firmware/effect76.bin": {
+    "bytes": 25686,
+    "sha256": "d4d5f31ff66787d7923c803b867fd551203a17dd90bde7538e1976f7665fef39"
+  },
+  "vibrator/firmware/effect77.bin": {
+    "bytes": 28818,
+    "sha256": "06acc4fe26f7b30833eb7cb2aa2c1da26938b39e614a94d21e49c5a58e2f985b"
+  },
+  "vibrator/firmware/effect78.bin": {
+    "bytes": 109322,
+    "sha256": "ae5693ff7eb78a66fa947061ba64501f71bda25e2170728a01335f54daebb582"
+  },
+  "vibrator/firmware/effect79.bin": {
+    "bytes": 43914,
+    "sha256": "d24734201db05065d5406759371194d24b4a5e2d11d74f7f18aab4971ad655b3"
+  },
+  "vibrator/firmware/effect8.bin": {
+    "bytes": 1832,
+    "sha256": "d19fcbd3a10f82de0400a91fbe14e143c87bb3d74d743c3e244cbe0d04eec196"
+  },
+  "vibrator/firmware/effect80.bin": {
+    "bytes": 64394,
+    "sha256": "2c547ef655a00847d1bbd49d15324aa364785cb5ae540c45587a710a01be9af6"
+  },
+  "vibrator/firmware/effect81.bin": {
+    "bytes": 117650,
+    "sha256": "ffcc90c7a0e2090b91160fa5011e94056053405a6b3c5a7af6a3c79e6bad3723"
+  },
+  "vibrator/firmware/effect82.bin": {
+    "bytes": 25574,
+    "sha256": "4f5e7e8c608189f6cae7425aafe0c12061a3d56cb37ce7dd8065e62780818e32"
+  },
+  "vibrator/firmware/effect83.bin": {
+    "bytes": 29550,
+    "sha256": "f6249ce7be11ab572a106074bb5fcc74bedec85c5ad14c2c494910ee9c7369d1"
+  },
+  "vibrator/firmware/effect84.bin": {
+    "bytes": 730,
+    "sha256": "c7fd391e3c747feb44797a36c0a31132e5e51c7c54882814d854df07ff4fc4e0"
+  },
+  "vibrator/firmware/effect85.bin": {
+    "bytes": 8062,
+    "sha256": "08d5de2714fb2b31bb306b81b6b4fc2584986646d7814e1e1e9646c31bdcd469"
+  },
+  "vibrator/firmware/effect86.bin": {
+    "bytes": 926,
+    "sha256": "23bb7ba1b6b6d4e9134e2921c0c862d570884262f36e425c31e0c764022d0ca6"
+  },
+  "vibrator/firmware/effect87.bin": {
+    "bytes": 32662,
+    "sha256": "9c100bcb48e35c3bf47afa939e00db024502f21f8969727417e02621c0b56f5c"
+  },
+  "vibrator/firmware/effect88.bin": {
+    "bytes": 1462,
+    "sha256": "51885dd63dbc4e37ecaefadbee750e1d29d3b7d1cfa9c747e62d320427f2b856"
+  },
+  "vibrator/firmware/effect89.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect9.bin": {
+    "bytes": 1496,
+    "sha256": "0f27fe217d6f346ad715357133faf2adff8df3d7ec48e423c54bfefca5e1fb95"
+  },
+  "vibrator/firmware/effect90.bin": {
+    "bytes": 28370,
+    "sha256": "489046fbeee2649668812ac22d00fcfcb31c6ec6d71a3528d8efb04428778ebf"
+  },
+  "vibrator/firmware/effect91.bin": {
+    "bytes": 770,
+    "sha256": "31603a33d7202b55e9ba00b854b732cb1db8114c68b22a189e045d6ce8e788a0"
+  },
+  "vibrator/firmware/effect92.bin": {
+    "bytes": 934,
+    "sha256": "2b615c869056a10567d9b22248909a1cb668bd00b688532f7fe34c898096efec"
+  },
+  "vibrator/firmware/effect93.bin": {
+    "bytes": 28370,
+    "sha256": "489046fbeee2649668812ac22d00fcfcb31c6ec6d71a3528d8efb04428778ebf"
+  },
+  "vibrator/firmware/effect94.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect95.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect96.bin": {
+    "bytes": 23882,
+    "sha256": "59c9b0e92b0573e71bf99b3ecd2b313f6ed87343231f0cb2e5b4ff76c202f71c"
+  },
+  "vibrator/firmware/effect97.bin": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vibrator/firmware/effect98.bin": {
+    "bytes": 199162,
+    "sha256": "47d296e680c94a43c1ae18a95ab7bf8fac8f011868abae37866cfaec88ef2247"
+  },
+  "vibrator/firmware/effect99.bin": {
+    "bytes": 944030,
+    "sha256": "ed2502133da5b2f1318f959ef8320cd57e55f384f5fd1a7cccfc2967671b9547"
+  },
+  "vibrator/runtime/libaachaptics.so": {
+    "bytes": 132113,
+    "sha256": "3b0a004692dfa209969f2bb6b0637606aed596a8c134a1549016b89e938a65c0"
+  },
+  "vibrator/runtime/libagmdevice.so": {
+    "bytes": 137641,
+    "sha256": "0db0db7ec835918e762636039d7fe38853574c40b1f27ad6c7128a54f460dfcb"
+  },
+  "vibrator/runtime/vendor.hardware.vibratorCL.impl.so": {
+    "bytes": 208361,
+    "sha256": "cbc47b93922f2d348e65c7601641186e2980e4a46046e3cf862e6b9be3fcd498"
+  },
+  "vibrator/runtime/vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk.so": {
+    "bytes": 140569,
+    "sha256": "0bc4d58b8a8c3a60706a7ff9aad2451cf8d86e2052f61d335a74b10b0cbd3355"
+  },
+  "vibrator/runtime/vendor.xiaomi.hardware.vibratorfeature.service": {
+    "bytes": 341457,
+    "sha256": "06b59546ce751d4477cb70fadd0cb5d1f2e76ab97812adb8247626fac75a4fb0"
   }
 }

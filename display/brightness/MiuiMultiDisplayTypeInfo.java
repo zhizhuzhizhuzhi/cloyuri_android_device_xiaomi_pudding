@@ -1,1 +1,1 @@
-package com.xiaomi.pudding.brightness.miui; public final class MiuiMultiDisplayTypeInfo { public static boolean isIndependentRearDevice(){return false;} }
+package com.xiaomi.pudding.brightness.miui; public final class MiuiMultiDisplayTypeInfo { public static boolean isFlipDevice(){return false;} public static boolean isFoldDevice(){return false;} public static boolean isIndependentRearDevice(){return false;} }

@@ -1,0 +1,4 @@
+
+# One manually controlled USB HID interface; allocated after linking.
+# Only system Settings may send reports.
+/dev/hidg0    0600   system     system

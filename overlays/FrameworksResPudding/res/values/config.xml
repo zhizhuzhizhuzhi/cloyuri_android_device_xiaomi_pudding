@@ -424,8 +424,8 @@
          when adapting to brighter or darker environments.  This parameter controls how quickly
          brightness changes occur in response to an observed change in light level that exceeds the
          hysteresis threshold. -->
-    <integer name="config_autoBrightnessBrighteningLightDebounce">3000</integer>
-    <integer name="config_autoBrightnessDarkeningLightDebounce">3000</integer>
+    <integer name="config_autoBrightnessBrighteningLightDebounce">1000</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">1000</integer>
 
     <!-- Screen brightness used to dim the screen when the user activity
          timeout expires.  May be less than the minimum allowed brightness setting
@@ -438,10 +438,10 @@
     <fraction name="config_autoBrightnessAdjustmentMaxGamma">100.0%</fraction>
 
     <!-- Fast brightness animation ramp rate in brightness units per second-->
-    <integer name="config_brightness_ramp_rate_fast">180</integer>
+    <integer name="config_brightness_ramp_rate_fast">4932</integer>
 
     <!-- Slow brightness animation ramp rate in brightness units per second-->
-    <integer name="config_brightness_ramp_rate_slow">15</integer>
+    <integer name="config_brightness_ramp_rate_slow">3946</integer>
 
     <!-- The bounding path of the cutout region of the main built-in display.
          Must either be empty if there is no cutout region, or a string that is parsable by
@@ -504,13 +504,10 @@
          non-zero. -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
 
-    <!-- Native AOSPA DC dimming page and policy, stock Xiaomi hardware backend. -->
-    <bool name="config_deviceDcDimmingUseXiaomiAidl">true</bool>
-    <integer name="config_screenBrightnessIdleDimDurationMillis">800</integer>
-    <string name="config_deviceDcDimmingSysfsNode" translatable="false">/sys/class/mi_display/disp-DSI-0/disp_param</string>
-    <!-- Front ALS only: use the native AOSPA single-sensor controller. -->
-    <bool name="config_useXiaomiDualAlsPolicy">true</bool>
-    <bool name="config_useLinearBrightnessCalibration">true</bool>
+    <!-- Panel mode voting and stock light-sensor selection run in the board service. -->
+    <string-array name="config_deviceSpecificSystemServices" translatable="false">
+        <item>com.xiaomi.pudding.brightness.stock.PuddingDisplayService</item>
+    </string-array>
     <string name="config_displayLightSensorType" translatable="false">android.sensor.light</string>
     <!-- Existing verified incompatible/private endpoints; device-scoped, not a common blacklist. -->
     <string-array name="config_systemPropertyNotificationExcludedServices" translatable="false">
@@ -519,9 +516,5 @@
         <item>android.os.casefoldingremover</item><item>storaged</item>
         <item>storaged_pri</item><item>wifinl80211</item>
     </string-array>
-    <!-- Automatic mobile-data switching is disabled; data SIM selection stays manual. -->
-    <integer name="auto_data_switch_availability_stability_time_threshold_millis">-1</integer>
-    <integer name="auto_data_switch_performance_stability_time_threshold_millis">-1</integer>
-    <!-- Optional ON_CHANGE rear ALS used only to veto suspected front-occlusion darkening. -->
-    <integer name="config_rearLightDarkeningGuardSensorType">33171055</integer>
+    <bool name="config_usbSessionPeripherals">true</bool>
 </resources>

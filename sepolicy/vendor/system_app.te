@@ -1,0 +1,5 @@
+get_prop(system_app, vendor_pudding_wifi_aware_capability_prop)
+
+# The platform signed, system UID dimming settings uses the OEM display HAL.
+hal_client_domain(system_app, vendor_hal_displayfeature_xiaomi)
+r_dir_file(system_app, vendor_sysfs_displayfeature)

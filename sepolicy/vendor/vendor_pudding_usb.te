@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+type vendor_pudding_usb_hid_device, dev_type;
+type vendor_pudding_usb_disk_file, file_type, data_file_type;
+
+# No hidraw, block device or arbitrary file access is required.
+allow system_app vendor_pudding_usb_hid_device:chr_file { open write getattr };
+allow vendor_hal_usb_qti vendor_pudding_usb_disk_file:dir { search open read write add_name remove_name getattr };
+allow vendor_hal_usb_qti vendor_pudding_usb_disk_file:file { create open read write getattr setattr rename unlink };
+
+# f_mass_storage opens the backing file in the HAL and performs I/O in its
+# file-storage kernel thread. No path lookup, creation or raw block device.
+allow kernel vendor_hal_usb_qti:fd use;
+allow kernel vendor_pudding_usb_disk_file:file { read write };

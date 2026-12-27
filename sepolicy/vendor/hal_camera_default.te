@@ -1,0 +1,11 @@
+# Factory OpenCL reads the GPU device symlink.
+allow hal_camera_default vendor_sysfs_kgsl:lnk_file r_file_perms;
+
+# OS4 MiAlgo decrypts its algorithm sections during library initialization.
+# Matches the factory vendor policy; keep the camera HAL enforcing.
+allow hal_camera_default self:process execmem;
+
+# Factory camera scheduling reads, plus a precisely labelled UFS statistic.
+allow hal_camera_default cgroup:file { getattr open read };
+allow hal_camera_default vendor_sysfs_kgsl:file { getattr open read };
+allow hal_camera_default vendor_sysfs_ufs_wb_stats:file { getattr open read };

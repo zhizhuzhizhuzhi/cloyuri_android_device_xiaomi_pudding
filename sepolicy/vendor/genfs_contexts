@@ -1,0 +1,2 @@
+# Pudding touch wake-source statistics use the standard suspend-readable type.
+genfscon sysfs /devices/platform/synaptics_tcm.0/wakeup u:object_r:sysfs_wakeup:s0

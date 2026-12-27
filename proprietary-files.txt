@@ -1319,7 +1319,7 @@ odm/lib64/libmfGhostDetection.so:vendor/lib64/libmfGhostDetection.so
 odm/lib64/libmialgo_ai_vision.so:vendor/lib64/libmialgo_ai_vision.so
 vendor/lib64/libmialgo.so
 odm/lib64/libmialgoengine_custom.so:vendor/lib64/libmialgoengine_custom.so
-odm/lib64/libmialgoengine.so:vendor/lib64/libmialgoengine.so
+odm/lib64/libmialgoengine.so:vendor/lib64/libmialgoengine.so;EXTRACT_ONLY
 odm/lib64/libmicamera_adapter.so:vendor/lib64/libmicamera_adapter.so
 odm/lib64/libmicamera_aidl_device_adaptor.so:vendor/lib64/libmicamera_aidl_device_adaptor.so;DISABLE_DEPS
 odm/lib64/libmicamera_aidl_device.so:vendor/lib64/libmicamera_aidl_device.so;DISABLE_DEPS
@@ -1809,3 +1809,14 @@ odm/mitee/ta/69e4f326-d5cd-e780-3987619f04784525.ta
 
 # Stock trusted VM read-only userspace disk referenced by qcvm_config.json
 odm/firmware_qtvm/system.img
+
+# Board display, VPP and performance adapters
+odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl;MODULE=pudding-citsensorservice
+vendor/bin/vppservice
+vendor/etc/init/vppservice.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.vpp-service.xml
+vendor/bin/init.kernel.post_boot-canoe_default_6_2.sh
+vendor/etc/perf/targetresourceconfigs.xml
+
+# Secondary ambient light sensor
+odm/etc/sensors/config/lightSensorConfigSec.json

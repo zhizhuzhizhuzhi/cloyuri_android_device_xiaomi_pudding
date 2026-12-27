@@ -9,23 +9,68 @@ prebuilt_etc {
 }
 
 
-// These declarations are compile-only. They are never packaged into the runtime JAR.
+// The vendor ABI declarations are compile-only. The runtime contains the actual DEX.
+filegroup {
+    name: "pudding-brightness-bridge-sources",
+    srcs: [
+        "FeatureParser.java",
+        "PuddingRampRates.java",
+        "RateBridge.java",
+        "StockHelpers.java",
+        "brightness/BrightnessReason.java",
+        "config/*.java",
+    ],
+}
+
 java_library {
     name: "PuddingStockBrightnessCompileApi",
-    srcs: ["compile-api/CompileApi.java", "StockHelpers.java", "config/HighBrightnessModeData.java"],
+    srcs: [
+        "compile-api/CompileApi.java",
+        ":pudding-brightness-bridge-sources",
+    ],
     libs: ["framework"],
     installable: false,
 }
 
 java_library {
     name: "PuddingStockBrightnessBridge",
-    srcs: ["Entry.java", "StockHelpers.java", "ResourceOverrides.java", "FeatureParser.java",
-           "MiuiMultiDisplayTypeInfo.java", "DcModePolicy.java", "config/*.java"],
-    libs: ["framework", "PuddingStockBrightnessCompileApi"],
+    srcs: [
+        ":pudding-brightness-bridge-sources",
+        "Entry.java",
+        "MainLightHistory.java",
+        "MiuiMultiDisplayTypeInfo.java",
+        "PuddingPanel.java",
+        "ResourceOverrides.java",
+        "TouchDisplayContext.java",
+    ],
+    libs: [
+        "framework",
+        "services.core",
+        "PuddingStockBrightnessCompileApi",
+    ],
     compile_dex: true,
     installable: false,
     system_ext_specific: true,
     optimize: { enabled: false },
+}
+
+prebuilt_etc {
+    name: "PuddingBrightnessDeviceResources",
+    src: "os4-miui-framework-overlay.apk",
+    filename: "framework-device-overlay.apk",
+    sub_dir: "pudding-brightness",
+    system_ext_specific: true,
+}
+
+// Panel mode votes belong to the lifetime of the system service, not the ALS session.
+java_library {
+    name: "pudding-hardware-adapters",
+    srcs: [
+        "adapters/*.java",
+        "DcModePolicy.java",
+    ],
+    libs: ["services.core"],
+    installable: true,
 }
 
 python_binary_host {
@@ -37,11 +82,25 @@ python_binary_host {
 java_genrule {
     name: "pudding_stock_brightness_runtime",
     tools: ["pudding_brightness_packager"],
-    srcs: ["os4-stock-policy.jar", "os4-stock-policy-sha256.txt", ":PuddingStockBrightnessBridge"],
+    srcs: [
+        "os4-stock-policy.jar",
+        "os4-refactor-nit.jar",
+        "os4-pocket-policy.jar",
+        "os4-wake-policy.jar",
+        "os4-touch-policy.jar",
+        "os4-torch-policy.jar",
+        "policies.sha256",
+        ":PuddingStockBrightnessBridge",
+    ],
     out: ["PuddingStockBrightness.jar"],
-    cmd: "$(location pudding_brightness_packager) --policy $(location os4-stock-policy.jar) " +
-         "--sha256 $(location os4-stock-policy-sha256.txt) --bridge $(location :PuddingStockBrightnessBridge) " +
-         "--out $(out)",
+    cmd: "$(location pudding_brightness_packager) --sha256 $(location policies.sha256) " +
+         "--bridge $(location :PuddingStockBrightnessBridge) --out $(out) " +
+         "--policy $(location os4-stock-policy.jar) " +
+         "--policy $(location os4-refactor-nit.jar) " +
+         "--policy $(location os4-pocket-policy.jar) " +
+         "--policy $(location os4-wake-policy.jar) " +
+         "--policy $(location os4-touch-policy.jar) " +
+         "--policy $(location os4-torch-policy.jar) ",
 }
 
 dex_import {

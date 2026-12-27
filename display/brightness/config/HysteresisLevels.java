@@ -1,1 +1,19 @@
-package com.xiaomi.pudding.brightness.stock.config; public class HysteresisLevels { public float getBrighteningThreshold(float v){throw new IllegalStateException("stock curve unavailable");} public float getDarkeningThreshold(float v){throw new IllegalStateException("stock curve unavailable");}}
+package com.xiaomi.pudding.brightness.stock.config;
+
+import com.xiaomi.pudding.brightness.stock.PuddingRampRates.AmbientLuxListener;
+
+public class HysteresisLevels {
+    private final AmbientLuxListener host;
+
+    public HysteresisLevels(AmbientLuxListener host) {
+        this.host = host;
+    }
+
+    public float getBrighteningThreshold(float lux) {
+        return host.getFallbackBrighteningThreshold(lux);
+    }
+
+    public float getDarkeningThreshold(float lux) {
+        return host.getFallbackDarkeningThreshold(lux);
+    }
+}

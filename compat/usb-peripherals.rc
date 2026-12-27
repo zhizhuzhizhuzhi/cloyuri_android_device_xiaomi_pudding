@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+on post-fs-data
+    mkdir /data/vendor/cloyuri_usb 0700 system system
+
+# QTI creates g1 and mass_storage.0 during zygote-start.
+on boot
+    mkdir /config/usb_gadget/g1/functions/hid.cloyuri 0770 system usb
+    chown system usb /config/usb_gadget/g1/functions/hid.cloyuri/protocol
+    chown system usb /config/usb_gadget/g1/functions/hid.cloyuri/subclass
+    chown system usb /config/usb_gadget/g1/functions/hid.cloyuri/report_length
+    chown system usb /config/usb_gadget/g1/functions/hid.cloyuri/report_desc
+    chown system usb /config/usb_gadget/g1/functions/mass_storage.0/lun.0/file
+    chown system usb /config/usb_gadget/g1/functions/mass_storage.0/lun.0/removable

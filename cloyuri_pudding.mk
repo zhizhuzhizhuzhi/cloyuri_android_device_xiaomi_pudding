@@ -11,9 +11,17 @@ TARGET_PREBUILT_KERNEL := $(PUDDING_KERNEL_PATH)/kernel
 TARGET_USES_KERNEL_PLATFORM := false
 TARGET_KERNEL_DLKM_DISABLE := true
 TARGET_PROVIDES_POWERHAL := true
+TARGET_PROVIDES_STRONGBOX_WEAVER := true
+TARGET_PROVIDES_VIBRATOR_SERVICE := true
+# This product ships the factory Thales services in thales/. Avoid generating
+# competing service and VINTF rules from either unused NXP implementation.
+PRODUCT_SOURCE_ROOT_DIRS += \
+    -hardware/nxp/keymint/generic \
+    -hardware/nxp/weaver/generic \
+    -vendor/nxp/opensource/keymaster
 TARGET_BOOT_ANIMATION_RES := 1080
 # Preserve CAF driver configuration without inheriting the older AOSPA QTI stack.
-TARGET_PUDDING_CAF_STACK := true
+TARGET_USES_QCOM_CAF_MAKEFILES := true
 PRODUCT_SOURCE_ROOT_DIRS += -hardware/xiaomi/aidl/touch
 
 # Inherit from products. Most specific first.
@@ -26,13 +34,14 @@ $(call inherit-product, device/xiaomi/pudding/device.mk)
 $(call inherit-product, vendor/cloyuri/config/common.mk)
 
 # Kernel and loadable modules
+# BoardConfig.mk generates modules.load.recovery from the matched kernel list.
 PUDDING_KERNEL_DIR := $(patsubst %/kernel,%,$(TARGET_PREBUILT_KERNEL))
 PUDDING_MODULE_RELEASE := $(PUDDING_KERNEL_RELEASE)
 PRODUCT_COPY_FILES += \
 	$(PUDDING_KERNEL_DIR)/kernel:kernel
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(PUDDING_KERNEL_DIR)/vendor_dlkm/,$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules) \
-    $(call find-copy-subdir-files,*,$(PUDDING_KERNEL_DIR)/vendor_ramdisk/,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules) \
+    $(filter-out %/modules.load.recovery,$(call find-copy-subdir-files,*,$(PUDDING_KERNEL_DIR)/vendor_ramdisk/,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules)) \
     $(call find-copy-subdir-files,*,$(PUDDING_KERNEL_DIR)/system_dlkm_flatten/,$(TARGET_COPY_OUT_SYSTEM_DLKM)/flatten/lib/modules) \
     $(call find-copy-subdir-files,*,$(PUDDING_KERNEL_DIR)/system_dlkm/,$(TARGET_COPY_OUT_SYSTEM_DLKM)/lib/modules/$(PUDDING_MODULE_RELEASE))
 
@@ -117,8 +126,11 @@ PRODUCT_SOURCE_ROOT_DIRS += \
     -vendor/codeaurora/commonsys/packages/apps/SoundRecorder \
     -vendor/qcom/opensource/commonsys/fm
 
-$(call soong_config_set,cloyuri_bootjars,qperformance,//device/xiaomi/pudding:pudding_QPerformance)
-$(call soong_config_set,cloyuri_bootjars,uxperformance,//device/xiaomi/pudding:pudding_UxPerformance)
-$(call soong_config_set,cloyuri_bootjars,wfdcommon,//device/xiaomi/pudding:pudding_WfdCommon)
+$(call soong_config_set,cloyuri_bootjars,qperformance,//device/xiaomi/pudding/bootjars:pudding_QPerformance)
+$(call soong_config_set,cloyuri_bootjars,uxperformance,//device/xiaomi/pudding/bootjars:pudding_UxPerformance)
+$(call soong_config_set,cloyuri_bootjars,wfdcommon,//device/xiaomi/pudding/bootjars:pudding_WfdCommon)
 
 PRODUCT_SOURCE_ROOT_DIRS += -device/honor -vendor/honor
+
+# Use a distinct install path so an in-place upgrade reads the new manifest.
+PRODUCT_PACKAGE_NAME_OVERRIDES += QtiTelephonyCompat:CloyuriPuddingQtiTelephonyCompat

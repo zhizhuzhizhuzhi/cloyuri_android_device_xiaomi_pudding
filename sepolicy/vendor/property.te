@@ -1,0 +1,2 @@
+# Non-sensitive, read-only Wi-Fi Aware capability queried by Settings.
+vendor_public_prop(vendor_pudding_wifi_aware_capability_prop)

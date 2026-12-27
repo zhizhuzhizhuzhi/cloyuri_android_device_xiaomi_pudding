@@ -2,4 +2,8 @@
 <resources>
     <!-- The stock CU/CMCC modem profiles use the UWB category for 5G-A indicators. -->
     <bool name="config_display_5g_a">true</bool>
+    <!-- The vibrator supports subtle feedback on the notification shelf. -->
+    <bool name="config_vibrateOnIconAnimation">true</bool>
+    <!-- TYPE_PICK_UP_GESTURE is separate from the panel's fingerprint touch path. -->
+    <bool name="config_doze_pickup_shows_udfps">true</bool>
 </resources>

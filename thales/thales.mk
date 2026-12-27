@@ -1,5 +1,6 @@
 # Original hardware is Thales; retain existing VINTF instances and executable labels.
-PRODUCT_PACKAGES := $(filter-out android.hardware.security.keymint3-service.strongbox.nxp android.hardware.weaver-service.nxp,$(PRODUCT_PACKAGES))
+PRODUCT_COPY_FILES += \
+    device/xiaomi/pudding/thales/android.hardware.strongbox_keystore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.strongbox_keystore.xml
 PRODUCT_PACKAGES += \
     PuddingThalesStrongbox \
     PuddingThalesWeaver \

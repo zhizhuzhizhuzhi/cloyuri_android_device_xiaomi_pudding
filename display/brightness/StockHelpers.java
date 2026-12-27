@@ -2,6 +2,7 @@ package com.xiaomi.pudding.brightness.stock;
 
 import android.content.res.TypedArray;
 import android.os.SystemClock;
+import com.xiaomi.pudding.brightness.stock.PuddingRampRates.AmbientLuxListener;
 
 // ABI adapters between original Xiaomi policy bytecode and the AOSPA host.
 // No lux filtering, source selection, hysteresis or scheduling is implemented here.
@@ -25,19 +26,20 @@ class AutomaticBrightnessControllerStub {
         boolean useDaemonSensorPolicyInProgress();
     }
 }
-class AutomaticBrightnessControllerImpl {
+class AutomaticBrightnessControllerImpl extends TorchBrightnessPolicy {
     static final int SENSOR_TYPE_ASSIST_LIGHT_FOV=33172112, SENSOR_TYPE_LIGHT_FOV=33172111;
-    boolean torch, backCamera, aon, game;
+    NightWakeController nightWake;
+    public void onDaemonSensorChanged(int type, float lux) {
+        if (nightWake != null) nightWake.onDaemonSensorChanged(type, lux);
+    }
+    boolean aon, game;
+    SliderBrightnessPolicy slider;
+    @Override public void updateLogicalNit(float value) { slider.updateLogicalNit(value); }
     DualSensorPolicy policy;
     protected boolean isUseMainLightSensor() { return policy.updateBrightnessUsingMainLightSensor(); }
     protected void shouldResetAssistSensorValue() { policy.shouldResetAssistSensorValue(); }
     public void notifyDrivingModeChange(boolean active) {} // Xiaomi telemetry only
     public void updateExpId(int id) {} // Xiaomi telemetry only
-    long torchCloseTime;
-    protected boolean getIsTorchOpen() { return torch && !backCamera; }
-    protected boolean checkAssistSensorValid() {
-        return backCamera || (!torch && System.currentTimeMillis()-torchCloseTime>1800);
-    }
     protected boolean isAonFlareEnabled() { return aon; }
     public boolean isRearScreenDevice() { return false; } // Pudding has one display.
     public boolean isGameSceneEnabled() { return game; }
@@ -53,23 +55,51 @@ class HysteresisLevelsStub {
 class HighBrightnessModeController {
     final com.xiaomi.pudding.brightness.stock.config.HighBrightnessModeData data =
             new com.xiaomi.pudding.brightness.stock.config.HighBrightnessModeData();
-    HighBrightnessModeController(float minimumLux) { data.minimumLux=minimumLux; }
-    public boolean deviceSupportsHbm() { return true; }
-    public com.xiaomi.pudding.brightness.stock.config.HighBrightnessModeData getHbmData() { return data; }
-}
-class BrightnessMappingStrategy {
-    public float convertToBrightness(float nits) { return android.util.Spline.createLinearSpline(new float[]{1f,2f,5f,10f,24f,59.8f,800f,2000f,3500f},new float[]{0f,0.0018930134f,0.005679042f,0.010075721f,0.017525647f,0.036638983f,0.49975574f,0.8239497f,1f}).interpolate(nits); }
-    public static float[] getFloatArray(TypedArray a) {
-        try {
-            float[] result=new float[a.length()];
-            for(int i=0;i<result.length;i++) {
-                if(!a.hasValue(i)) throw new IllegalArgumentException("Missing stock curve entry: "+i);
-                result[i]=a.getFloat(i,Float.NaN);
-                if(!Float.isFinite(result[i]))
-                    throw new IllegalArgumentException("Non-finite stock curve entry: "+i);
-            }
-            return result;
-        } finally { a.recycle(); }
+    private final AmbientLuxListener host;
+    HighBrightnessModeController(AmbientLuxListener host) { this.host = host; }
+    public boolean deviceSupportsHbm() { return host.deviceSupportsHbm(); }
+    public com.xiaomi.pudding.brightness.stock.config.HighBrightnessModeData getHbmData() {
+        data.minimumLux = host.getHbmMinimumLux();
+        return data;
     }
 }
-class DisplayDebugConfig { static boolean DEBUG_ABC=false; }
+abstract class BrightnessMappingStrategy {
+    public abstract float convertToNits(float brightness);
+    public abstract float convertToBrightness(float nits);
+    public float getBrightnessFromNits(float nits) { return convertToBrightness(nits); }
+    public static float[] getFloatArray(TypedArray a) {
+        int count = a.length();
+        float[] values = new float[count];
+        for (int i = 0; i < count; i++) {
+            values[i] = a.getFloat(i, -1.0f);
+        }
+        a.recycle();
+        return values;
+    }
+}
+class DisplayDebugConfig { static boolean DEBUG_ABC=false, DEBUG_LDA=false, DEBUG_DPC=false; }
+
+class StockResources {
+    static volatile android.content.res.Resources resources;
+    public static android.content.res.Resources getSystem() {
+        return java.util.Objects.requireNonNull(resources);
+    }
+}
+
+class DisplayDeviceConfig {
+    com.xiaomi.pudding.brightness.stock.PuddingRampRates.Host host;
+    public float getBacklightFromBrightness(float brightness) { return host.backlight(brightness); }
+    float[] nits, brightness;
+    com.xiaomi.pudding.brightness.stock.config.HighBrightnessModeData hbm;
+    public float[] getNits() { return nits; }
+    public float[] getBrightness() { return brightness; }
+    public com.xiaomi.pudding.brightness.stock.config.HighBrightnessModeData getHighBrightnessModeData() { return hbm; }
+    final java.util.function.DoubleUnaryOperator toNits, fromNits;
+    DisplayDeviceConfig(java.util.function.DoubleUnaryOperator toNits,
+            java.util.function.DoubleUnaryOperator fromNits) {
+        this.toNits = toNits;
+        this.fromNits = fromNits;
+    }
+    public float getNitsFromBacklight(float backlight) { return (float) toNits.applyAsDouble(backlight); }
+    public float getBrightnessFromNit(float nits) { return (float) fromNits.applyAsDouble(nits); }
+}

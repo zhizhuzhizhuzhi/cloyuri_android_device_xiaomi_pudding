@@ -1,0 +1,16 @@
+/dev/socket/audio_us_socket_0 u:object_r:audio_socket:s0
+
+# Pudding original HAL implementations use unique build output names.
+/vendor/bin/hw/pudding\.strongbox-service\.thales u:object_r:vendor_hal_keymint_strongbox_exec:s0
+/vendor/bin/hw/pudding\.weaver-service\.thales u:object_r:vendor_hal_weaver_default_exec:s0
+/vendor/bin/hw/pudding\.vibrator-service\.stock318 u:object_r:hal_vibrator_default_exec:s0
+
+/vendor/bin/pudding-misys-service    u:object_r:vendor_hal_pudding_misys_default_exec:s0
+
+/vendor/bin/pudding-misys-core-service    u:object_r:vendor_hal_pudding_misys_core_exec:s0
+
+# Factory trusted VM userspace image.
+/(odm|vendor/odm)/firmware_qtvm(/.*)?    u:object_r:vendor_vm_file:s0
+
+/dev/hidg0                           u:object_r:vendor_pudding_usb_hid_device:s0
+/data/vendor/cloyuri_usb(/.*)?       u:object_r:vendor_pudding_usb_disk_file:s0

@@ -33,20 +33,29 @@ def dex_payloads(path):
             raise ValueError("DEX missing: " + str(path))
         return [archive.read(n) for n in sorted(names)]
 
-def package(policy, expected_sha256, bridge, output):
-    if hashlib.sha256(Path(policy).read_bytes()).hexdigest() != expected_sha256.strip():
-        raise ValueError("Stock policy SHA256 mismatch")
-    stock = dex_payloads(policy)
+def package(policies, expected_sha256, bridge, output):
+    expected = [line.split() for line in expected_sha256.splitlines()]
+    if len(expected) != len(policies) or not policies:
+        raise ValueError("Policy list mismatch")
+    stock = []
+    for file, (checksum, name) in zip(policies, expected):
+        path = Path(file)
+        if path.name != name or hashlib.sha256(path.read_bytes()).hexdigest() != checksum:
+            raise ValueError("Stock policy input changed: " + name)
+        stock.extend(dex_payloads(path))
     compiled = dex_payloads(bridge)
-    stock_classes = set().union(*(descriptors(d) for d in stock))
+    all_classes = set()
+    for dex in stock + compiled:
+        classes = descriptors(dex)
+        if all_classes.intersection(classes):
+            raise ValueError("Duplicate policy classes: " + str(sorted(all_classes & classes)))
+        all_classes |= classes
     bridge_classes = set().union(*(descriptors(d) for d in compiled))
-    overlap = stock_classes & bridge_classes
-    if overlap:
-        raise ValueError("Compile-only stubs leaked into bridge: " + str(sorted(overlap)))
     required = "Lcom/xiaomi/pudding/brightness/stock/Entry;"
     if required not in bridge_classes:
         raise ValueError("Compiled Entry missing")
-    all_classes = stock_classes | bridge_classes
+    if "Lcom/xiaomi/pudding/brightness/stock/PuddingPanel;" not in bridge_classes:
+        raise ValueError("Device entry point missing")
     if any("Probe" in name or "CompileApi" in name for name in all_classes):
         raise ValueError("Development-only class in runtime")
     with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
@@ -58,7 +67,8 @@ def package(policy, expected_sha256, bridge, output):
 
 def main():
     parser = argparse.ArgumentParser()
-    for name in ["policy", "sha256", "bridge", "out"]:
+    parser.add_argument("--policy", action="append", required=True)
+    for name in ["sha256", "bridge", "out"]:
         parser.add_argument("--" + name, required=True)
     args = parser.parse_args()
     package(args.policy, Path(args.sha256).read_text(), args.bridge, args.out)

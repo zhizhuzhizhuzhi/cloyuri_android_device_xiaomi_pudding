@@ -16,12 +16,16 @@ import android.os.UserHandle;
 import android.provider.Settings;
 import android.util.Slog;
 import android.view.Display;
+
+import com.android.internal.display.DcDimming;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 
 /** Stock HyperOS DC/ARR classification through AOSP's system requested-mode vote. */
 public final class DcModePolicy {
     private static final String TAG = "PuddingDcModePolicy";
+    private static final boolean DEFAULT_DC = true;
     private static DcModePolicy instance;
     private final Context context;
     private final DisplayManager manager;
@@ -43,7 +47,7 @@ public final class DcModePolicy {
         manager = context.getSystemService(DisplayManager.class);
         service = IDisplayManager.Stub.asInterface(ServiceManager.getService("display"));
         context.getContentResolver().registerContentObserver(
-                Settings.System.getUriFor("dc_dimming_state"), false,
+                Settings.System.getUriFor(DcDimming.SETTING), false,
                 new ContentObserver(handler) {
                     @Override public void onChange(boolean selfChange) { update(); }
                 }, UserHandle.USER_ALL);
@@ -87,23 +91,38 @@ public final class DcModePolicy {
     }
 
     private void update() {
-        desiredDc = Settings.System.getIntForUser(context.getContentResolver(),
-                "dc_dimming_state", 1, UserHandle.USER_CURRENT) == 1;
-        Display display = manager.getDisplay(Display.DEFAULT_DISPLAY);
-        int[] next = display == null ? null : classify(display.getSupportedModes(), desiredDc);
-        if (Arrays.equals(allowed, next)) return;
         try {
-            service.requestDisplayModes(token, Display.DEFAULT_DISPLAY, next);
-            allowed = next;
-            submissions++;
-            status = next == null ? "panel modes unavailable" : "active";
-            Settings.Secure.putIntForUser(context.getContentResolver(),
-                    "mimotion_pwm_enable", desiredDc ? 1 : 2, UserHandle.USER_CURRENT);
-            Slog.i(TAG, "DC=" + desiredDc + " allowedModes=" + Arrays.toString(next));
-        } catch (RemoteException | RuntimeException error) {
+            applyModes();
+        } catch (RemoteException | RuntimeException | LinkageError error) {
             status = "request failed: " + error;
             Slog.e(TAG, "Could not apply panel mode vote", error);
+            try {
+                DcDimming.setPolicyCapability(false, DEFAULT_DC);
+            } catch (RuntimeException unavailable) {
+                Slog.e(TAG, "Could not publish panel availability", unavailable);
+            }
         }
+    }
+
+    private void applyModes() throws RemoteException {
+        desiredDc = Settings.System.getIntForUser(context.getContentResolver(),
+                DcDimming.SETTING, DEFAULT_DC ? 1 : 0, UserHandle.USER_CURRENT) == 1;
+        Display display = manager.getDisplay(Display.DEFAULT_DISPLAY);
+        int[] next = display == null ? null : classify(display.getSupportedModes(), desiredDc);
+        if (Arrays.equals(allowed, next)) {
+            DcDimming.setPolicyCapability(next != null, DEFAULT_DC);
+            return;
+        }
+        service.requestDisplayModes(token, Display.DEFAULT_DISPLAY, next);
+        allowed = next;
+        submissions++;
+        status = next == null ? "panel modes unavailable" : "active";
+        DcDimming.setPolicyCapability(next != null, DEFAULT_DC);
+        if (next != null) {
+            Settings.Secure.putIntForUser(context.getContentResolver(),
+                    "mimotion_pwm_enable", desiredDc ? 1 : 2, UserHandle.USER_CURRENT);
+        }
+        Slog.i(TAG, "DC=" + desiredDc + " allowedModes=" + Arrays.toString(next));
     }
 
     static synchronized String dumpPolicy() {
